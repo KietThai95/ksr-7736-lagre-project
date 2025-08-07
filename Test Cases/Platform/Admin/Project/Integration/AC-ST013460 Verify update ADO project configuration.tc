@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013460 Verify update ADO project configuration</name>
+   <tag>story-test,ui,p2,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9b81e104-99ba-4601-b937-ded763ae1f67</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>efc95480-f45d-49df-8075-132fc35db3f6</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'TO_Gen3_QA'</defaultValue>
+      <description></description>
+      <id>bee5d024-662f-441c-9da1-4f8128adf0e2</id>
+      <masked>false</masked>
+      <name>projectName</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013486 Verify accessibility of System General</name>
+   <tag>fast-test,ui,p1,admin-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>684a623e-c905-47a5-b354-1b74330a1448</testCaseGuid>
+</TestCaseEntity>

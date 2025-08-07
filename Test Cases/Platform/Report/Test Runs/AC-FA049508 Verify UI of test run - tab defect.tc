@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA049508 Verify UI of test run - tab defect</name>
+   <tag>fast-test,ui,p1,test-run</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3c587ff8-7ece-4a5f-9dca-8a19c218f113</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>d4354e8a-d6a2-4080-b7cd-c014017a38c6</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value>1-1</value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>02883de4-89df-42aa-9132-34012faef657</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>be8256c8-f014-4b0b-831f-a2c44853b49a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Admin'</defaultValue>
+      <description></description>
+      <id>02883de4-89df-42aa-9132-34012faef657</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'7131'</defaultValue>
+      <description></description>
+      <id>be8256c8-f014-4b0b-831f-a2c44853b49a</id>
+      <masked>false</masked>
+      <name>testRunId</name>
+   </variable>
+</TestCaseEntity>

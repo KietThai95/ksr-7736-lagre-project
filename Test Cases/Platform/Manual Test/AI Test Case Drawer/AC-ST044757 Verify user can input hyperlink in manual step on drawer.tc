@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044757 Verify user can input hyperlink in manual step on drawer</name>
+   <tag>story-test,ui,p1,drawer,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3954deaa-9035-4c89-8176-27baec071d51</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>93eca050-3cba-4fbe-951b-a857df670b08</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6dcd42d9-ae50-4ff8-bdf0-25f5ce995843</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>93eca050-3cba-4fbe-951b-a857df670b08</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>6dcd42d9-ae50-4ff8-bdf0-25f5ce995843</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+</TestCaseEntity>

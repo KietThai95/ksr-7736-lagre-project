@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA10209529 Verify accessibility of Edit Schedule Manual Test Run Page</name>
+   <tag>fast-test,ui,p1,EditManualTestRun,mt-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6ef1302f-1284-4244-87ba-a53c91f52607</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>29b7d8c5-d37d-41c2-bc30-bd78f562c83d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>29b7d8c5-d37d-41c2-bc30-bd78f562c83d</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

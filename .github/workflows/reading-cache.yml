@@ -1,0 +1,29 @@
+name: Read Latest Deploy Count
+
+on:
+  workflow_dispatch:
+
+jobs:
+  read-counter:
+    runs-on: ubuntu-latest
+    steps:
+
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Restore deploy-count cache
+      uses: actions/cache@v4
+      with:
+        path: deploy-count.txt
+        key: deploy-count-cache-${{ github.run_id }}
+        restore-keys: |
+          deploy-count-cache-
+
+    - name: Read and print deploy counts
+      run: |
+        if [ -f deploy-count.txt ]; then
+          echo "Current Deploy Counts:"
+          cat deploy-count.txt
+        else
+          echo "deploy-count.txt not found in cache."
+        fi

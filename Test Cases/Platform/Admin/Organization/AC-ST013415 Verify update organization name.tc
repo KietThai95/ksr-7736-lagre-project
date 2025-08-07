@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013415 Verify update organization name</name>
+   <tag>story-test,ui,p2,organization</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>24509457-77ef-4777-8dd2-5d4dedc13cae</testCaseGuid>
+</TestCaseEntity>

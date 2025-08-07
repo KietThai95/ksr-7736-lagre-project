@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013446 Verify create, update and delete api key</name>
+   <tag>story-test,ui,p2,user-info</tag>
+   <comment></comment>
+   <testCaseGuid>a2866b3a-ac3c-473b-b93a-042b8031f7a3</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>431461a3-fd44-42d4-ad2f-c4c2637db832</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1d13d36d-fe89-4605-9223-0ebddf212861</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>74bf258e-1808-46e0-bd66-e2b953b5039b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Automation API Key'</defaultValue>
+      <description></description>
+      <id>431461a3-fd44-42d4-ad2f-c4c2637db832</id>
+      <masked>false</masked>
+      <name>apiName</name>
+   </variable>
+   <variable>
+      <defaultValue>'12/29/2026'</defaultValue>
+      <description></description>
+      <id>1d13d36d-fe89-4605-9223-0ebddf212861</id>
+      <masked>false</masked>
+      <name>expiration</name>
+   </variable>
+   <variable>
+      <defaultValue>'Automation API Key Description'</defaultValue>
+      <description></description>
+      <id>74bf258e-1808-46e0-bd66-e2b953b5039b</id>
+      <masked>false</masked>
+      <name>description</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044703 Verify user can cut paste a row by keyboard shortcut</name>
+   <tag>story-test,ui,p1,editor,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ef6e0c3d-5637-43f5-b129-4db55f4b0235</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3bfb240d-6dac-4aee-be71-c26bcbe89d77</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b972d76a-3b07-4774-822b-d72202cad803</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>3bfb240d-6dac-4aee-be71-c26bcbe89d77</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>b972d76a-3b07-4774-822b-d72202cad803</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+</TestCaseEntity>

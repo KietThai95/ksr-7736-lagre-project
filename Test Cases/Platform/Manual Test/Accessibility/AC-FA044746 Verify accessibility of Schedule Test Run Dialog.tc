@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA044746 Verify accessibility of Schedule Test Run Dialog</name>
+   <tag>fast-test,ui,p1,TestPak,mt-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>960f4e10-5ac1-4eaa-9bcc-2c06b512d9af</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0310d397-9187-4395-aaa7-496c6670b956</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>0310d397-9187-4395-aaa7-496c6670b956</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

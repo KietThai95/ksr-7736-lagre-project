@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054704 Verify UI of Repo View</name>
+   <tag>fast-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>80c9e40e-1929-4d0d-95b9-33eb466e0931</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>07932129-1c1b-4f93-b629-71ef6234867c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9f8cb92e-1eff-429f-a51a-a5291785c629</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>987046bf-8588-409d-9057-0b8bdea07b25</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>07932129-1c1b-4f93-b629-71ef6234867c</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Demo-Bulk-Operation'</defaultValue>
+      <description></description>
+      <id>9f8cb92e-1eff-429f-a51a-a5291785c629</id>
+      <masked>false</masked>
+      <name>repoName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Main Test Cases'</defaultValue>
+      <description></description>
+      <id>987046bf-8588-409d-9057-0b8bdea07b25</id>
+      <masked>false</masked>
+      <name>subFolderName</name>
+   </variable>
+</TestCaseEntity>

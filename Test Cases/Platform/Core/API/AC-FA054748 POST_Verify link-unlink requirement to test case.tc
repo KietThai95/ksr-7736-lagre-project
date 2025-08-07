@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054748 POST_Verify link-unlink requirement to test case</name>
+   <tag>fast-test,api,p1,tests</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b0ac16a2-3b16-42cb-b458-fb6e1f281d14</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0d2cc1ac-a19c-40ba-8b22-331a599d18dd</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2c0f63ce-d0e0-4bdc-acb5-cc4bf5402d69</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>92cc395a-6812-49c7-9cbd-2b91cf71cd11</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>0d2cc1ac-a19c-40ba-8b22-331a599d18dd</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>2c0f63ce-d0e0-4bdc-acb5-cc4bf5402d69</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>92cc395a-6812-49c7-9cbd-2b91cf71cd11</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+</TestCaseEntity>

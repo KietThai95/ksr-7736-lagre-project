@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013462 Verify create REPO project configuration</name>
+   <tag>story-test,ui,p2,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>62a34575-e4cb-45c3-adfc-9d0d1de4ae82</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>253ea25a-9b5b-42b4-8cef-5f5fe0ba77bd</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value>2</value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Admin/AC-ST013462</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>253ea25a-9b5b-42b4-8cef-5f5fe0ba77bd</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Org Url</value>
+      <variableId>7a9ab5ff-5dc2-4a06-b3cd-c020248e97cf</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>253ea25a-9b5b-42b4-8cef-5f5fe0ba77bd</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>IntegrationUrl</value>
+      <variableId>52148d86-5f16-4682-84c3-e83438199a24</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>253ea25a-9b5b-42b4-8cef-5f5fe0ba77bd</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Repo Name</value>
+      <variableId>5261d032-1a50-4b31-aebf-e594523aff50</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>253ea25a-9b5b-42b4-8cef-5f5fe0ba77bd</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Integration Type</value>
+      <variableId>cd644a32-838b-47dc-9751-dc2a1986a52c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>253ea25a-9b5b-42b4-8cef-5f5fe0ba77bd</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Branch</value>
+      <variableId>e479dea9-85fa-40e6-8b64-fbaf36fa024e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>' https://github.com/katalon-studio'</defaultValue>
+      <description></description>
+      <id>7a9ab5ff-5dc2-4a06-b3cd-c020248e97cf</id>
+      <masked>false</masked>
+      <name>orgUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://github.com/katalon-studio/katalon-platform-qengineer-automation'</defaultValue>
+      <description></description>
+      <id>52148d86-5f16-4682-84c3-e83438199a24</id>
+      <masked>false</masked>
+      <name>integrationUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'katalon-platform-qengineer-automation'</defaultValue>
+      <description></description>
+      <id>5261d032-1a50-4b31-aebf-e594523aff50</id>
+      <masked>false</masked>
+      <name>repoName</name>
+   </variable>
+   <variable>
+      <defaultValue>'GITHUB'</defaultValue>
+      <description></description>
+      <id>cd644a32-838b-47dc-9751-dc2a1986a52c</id>
+      <masked>false</masked>
+      <name>integrationType</name>
+   </variable>
+   <variable>
+      <defaultValue>'main'</defaultValue>
+      <description></description>
+      <id>e479dea9-85fa-40e6-8b64-fbaf36fa024e</id>
+      <masked>false</masked>
+      <name>branch</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST01347 Verify role permission data</name>
+   <tag>story-test,ui,p2,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>89cb8125-3baa-4211-b99e-cf0a011f18ea</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>6956d501-9212-410d-b5c6-226ad73c084e</id>
+      <iterationEntity>
+         <iterationType>RANGE</iterationType>
+         <value>1-7</value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Admin/AC-ST01347</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>6956d501-9212-410d-b5c6-226ad73c084e</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Role</value>
+      <variableId>8e01ab55-be4d-45db-9d09-d3498600c821</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>6956d501-9212-410d-b5c6-226ad73c084e</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>RowIndex</value>
+      <variableId>8caf573f-2c17-421c-8601-da55186649b6</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>8e01ab55-be4d-45db-9d09-d3498600c821</id>
+      <masked>false</masked>
+      <name>Role</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>8caf573f-2c17-421c-8601-da55186649b6</id>
+      <masked>false</masked>
+      <name>RowIndex</name>
+   </variable>
+</TestCaseEntity>

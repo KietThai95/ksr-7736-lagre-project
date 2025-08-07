@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013473 Verify update Jira project configuration</name>
+   <tag>story-test,ui,p2,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>933fa222-5637-4d9f-a533-120503e42233</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>28dd3fb1-864d-4380-abc0-583c0294b747</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'My Scrum Test Project'</defaultValue>
+      <description></description>
+      <id>28dd3fb1-864d-4380-abc0-583c0294b747</id>
+      <masked>false</masked>
+      <name>projectName</name>
+   </variable>
+</TestCaseEntity>

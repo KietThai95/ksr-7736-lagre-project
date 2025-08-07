@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST06102 Verify live test with mobile app</name>
+   <tag>story-test,p1,ui,live-test</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a38cd829-1bb2-4417-80f0-d577faf07d05</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>765a132a-1abb-4cef-a304-7d88a0269460</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Prj Quality Engineering - Native app'</defaultValue>
+      <description></description>
+      <id>765a132a-1abb-4cef-a304-7d88a0269460</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+</TestCaseEntity>

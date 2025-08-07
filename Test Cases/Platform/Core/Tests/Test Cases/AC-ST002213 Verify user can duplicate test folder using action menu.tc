@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST002213 Verify user can duplicate test folder using action menu</name>
+   <tag>story-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fc283458-301e-4ba5-a120-01a87351aeba</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8dbf45dd-755d-498e-99c5-939bf7557424</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>36d8e106-d1b3-4d2b-bdb5-0ddd58c8ae6c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>8dbf45dd-755d-498e-99c5-939bf7557424</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>36d8e106-d1b3-4d2b-bdb5-0ddd58c8ae6c</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC07 POST_Release license_HealthCheck</name>
+   <tag>api,admin-ks,health-check</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2844548c-04de-44c4-aef6-9aa673ad1909</testCaseGuid>
+</TestCaseEntity>

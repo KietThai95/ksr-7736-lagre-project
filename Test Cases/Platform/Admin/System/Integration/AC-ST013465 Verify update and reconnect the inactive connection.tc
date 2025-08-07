@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013465 Verify update and reconnect the inactive connection</name>
+   <tag>story-test,ui,p2,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7d3aec75-9cca-4c2a-8ee5-115de5f97980</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ce076826-3059-4900-94d0-ac789a9c5066</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'My ADO'</defaultValue>
+      <description></description>
+      <id>41b94aa3-5535-4016-8007-a9308a0409aa</id>
+      <masked>false</masked>
+      <name>ADOName</name>
+   </variable>
+</TestCaseEntity>

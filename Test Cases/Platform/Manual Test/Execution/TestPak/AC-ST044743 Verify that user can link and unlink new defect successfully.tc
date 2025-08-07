@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044743 Verify that user can link and unlink new defect successfully</name>
+   <tag>story-test,ui,p1,testpak,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>49500c2b-524b-4645-acbe-eec02412918b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5b874a28-9aa0-4d24-8d70-69e2a3d043f1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d9a29bef-f19a-46ee-9579-b92ff58bf018</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3f851e23-1fbe-42ef-9a9e-f22adc15c368</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>5b874a28-9aa0-4d24-8d70-69e2a3d043f1</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'MTT-5 Test 5'</defaultValue>
+      <description></description>
+      <id>d9a29bef-f19a-46ee-9579-b92ff58bf018</id>
+      <masked>false</masked>
+      <name>existingDefect</name>
+   </variable>
+   <variable>
+      <defaultValue>'Test'</defaultValue>
+      <description></description>
+      <id>3f851e23-1fbe-42ef-9a9e-f22adc15c368</id>
+      <masked>false</masked>
+      <name>title</name>
+   </variable>
+</TestCaseEntity>

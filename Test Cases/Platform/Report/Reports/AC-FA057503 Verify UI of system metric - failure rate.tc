@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA057503 Verify UI of system metric - failure rate</name>
+   <tag>fast-test,ui,p1,report</tag>
+   <comment></comment>
+   <testCaseGuid>32f3527d-316f-47e9-8de1-acf38e8e37ee</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>e10ef397-fbf2-4c01-b0f0-319ca6f718c3</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>10ea9554-0430-47ab-a108-99635289b09b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Admin'</defaultValue>
+      <description></description>
+      <id>10ea9554-0430-47ab-a108-99635289b09b</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

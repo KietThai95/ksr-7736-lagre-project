@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA002225 Verify UI of import test case via csv</name>
+   <tag>fast-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d099ebd9-62d8-4716-b5d6-01102f6c2359</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b44d1c0e-be81-4fcc-8ced-737c3da79859</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a8bab8a9-3182-4924-a7c5-a94453058721</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Test Cases/Import Test Case via CSV'</defaultValue>
+      <description></description>
+      <id>b44d1c0e-be81-4fcc-8ced-737c3da79859</id>
+      <masked>false</masked>
+      <name>path</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>a8bab8a9-3182-4924-a7c5-a94453058721</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+</TestCaseEntity>

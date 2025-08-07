@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013427 POST_Verify create project</name>
+   <tag>fast-test,api,p1,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8aef8c3c-5a31-4107-a407-db28818e514f</testCaseGuid>
+</TestCaseEntity>

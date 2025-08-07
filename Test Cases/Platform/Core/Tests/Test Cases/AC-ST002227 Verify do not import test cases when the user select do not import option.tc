@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST002227 Verify do not import test cases when the user select do not import option</name>
+   <tag>story-test,ui,p2,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2fe2d8f7-6cce-4d0f-aa2a-cf357192ed79</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c6b4e4c8-d211-4ad5-a286-d6236983c31f</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>c6b4e4c8-d211-4ad5-a286-d6236983c31f</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+</TestCaseEntity>

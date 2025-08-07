@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA049532 - Total Defect During Period By Satus - Verify Clear All button function</name>
+   <tag>fast-test,ui,p1,report</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>378c10ca-0f0b-4431-b8cf-1f596a14796d</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>d4354e8a-d6a2-4080-b7cd-c014017a38c6</id>
+      <iterationEntity>
+         <iterationType>RANGE</iterationType>
+         <value>1-1</value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>781fb155-3fc1-43d6-afeb-a68a0498c655</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d8bb14bd-6f16-4186-92d1-acc3a8a62227</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Admin'</defaultValue>
+      <description></description>
+      <id>781fb155-3fc1-43d6-afeb-a68a0498c655</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Requirement Coverage'</defaultValue>
+      <description></description>
+      <id>d8bb14bd-6f16-4186-92d1-acc3a8a62227</id>
+      <masked>false</masked>
+      <name>report</name>
+   </variable>
+</TestCaseEntity>

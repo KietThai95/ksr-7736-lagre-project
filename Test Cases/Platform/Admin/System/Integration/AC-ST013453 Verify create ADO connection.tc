@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013453 Verify create ADO connection</name>
+   <tag>story-test,ui,p2,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4a42f97f-d7f3-4006-8858-c8b1890b8b82</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9da6f8c9-b7ef-443d-bbc5-fd4964186e46</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e2edb6f3-39dd-48e2-a576-e5da359762d8</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'A while back I needed to count the amount of letter'</defaultValue>
+      <description></description>
+      <id>9da6f8c9-b7ef-443d-bbc5-fd4964186e46</id>
+      <masked>false</masked>
+      <name>exceed50chars</name>
+   </variable>
+   <variable>
+      <defaultValue>'oPgJLauuhEGViamp4whq6hiD61aL1WwwEuTL7FXvn1z7Hhf+C30j76K6Qvv0QTcQBwzqTBkER2mUjS1X9/+ZBe+h5J2TApZMQRDmm8riTjNF5aKPF4j/YQ=='</defaultValue>
+      <description></description>
+      <id>e2edb6f3-39dd-48e2-a576-e5da359762d8</id>
+      <masked>false</masked>
+      <name>encryptedToken</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054721 Verify UI of Move pop up</name>
+   <tag>fast-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b287bed3-9c4e-401d-a5d2-6c4afa565aba</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5fa08b3b-5cde-4fa8-a17a-90212055cc53</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7a361e22-67a8-4d46-96c0-e4752511f6bb</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4b578c74-1f75-48b2-90f0-054c30d7aaa0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e9df923d-4172-455c-90a6-38e2bb218c96</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>5fa08b3b-5cde-4fa8-a17a-90212055cc53</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>7a361e22-67a8-4d46-96c0-e4752511f6bb</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'API'</defaultValue>
+      <description></description>
+      <id>4b578c74-1f75-48b2-90f0-054c30d7aaa0</id>
+      <masked>false</masked>
+      <name>folderName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Folder AC-ST054721'</defaultValue>
+      <description></description>
+      <id>e9df923d-4172-455c-90a6-38e2bb218c96</id>
+      <masked>false</masked>
+      <name>moveToFolderName</name>
+   </variable>
+</TestCaseEntity>

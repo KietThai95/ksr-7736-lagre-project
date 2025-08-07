@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013467 Verify AI Service page</name>
+   <tag>fast-test,ui,p1,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fb7a2029-71c1-411e-8963-76664d35d244</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fe3dca75-7bee-4240-bbae-c698a5073d1f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d2430e37-6174-40e5-ae9a-1914a871aee1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7d84e0e5-0a63-4334-89fa-d0c2e2275d66</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Confirm AI Key Source Change'</defaultValue>
+      <description></description>
+      <id>fe3dca75-7bee-4240-bbae-c698a5073d1f</id>
+      <masked>false</masked>
+      <name>confirmKeyTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'Your account will use Katalon’s provided AI services.'</defaultValue>
+      <description></description>
+      <id>d2430e37-6174-40e5-ae9a-1914a871aee1</id>
+      <masked>false</masked>
+      <name>defaultKatalonKeyContent</name>
+   </variable>
+   <variable>
+      <defaultValue>'Your account will rely on your organization’s AI key. Ensure it is correctly configured. Do you want to proceed with this change?'</defaultValue>
+      <description></description>
+      <id>7d84e0e5-0a63-4334-89fa-d0c2e2275d66</id>
+      <masked>false</masked>
+      <name>useOrgAIKeyContent</name>
+   </variable>
+</TestCaseEntity>

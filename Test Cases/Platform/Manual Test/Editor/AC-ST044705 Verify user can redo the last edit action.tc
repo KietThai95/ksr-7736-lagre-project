@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044705 Verify user can redo the last edit action</name>
+   <tag>story-test,ui,p1,editor,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7ebf9f6b-5b55-4540-ade9-3dadac6a09d6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b2a7e4df-b71c-457f-bc09-fb226f77746a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>dccef8d5-78b8-4142-9275-d00fca9ccb2c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>b2a7e4df-b71c-457f-bc09-fb226f77746a</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>dccef8d5-78b8-4142-9275-d00fca9ccb2c</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+</TestCaseEntity>

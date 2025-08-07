@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044726 Verify that use can Generate and Regenerate Steps for Existing Test Case</name>
+   <tag>story-test,ui,p1,generatedSteps</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>23e3ac0f-903f-4fd9-bb2f-8b9d725bcda6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>302cd04b-080d-4ad9-a2f9-c93a4b2f8378</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>302cd04b-080d-4ad9-a2f9-c93a4b2f8378</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

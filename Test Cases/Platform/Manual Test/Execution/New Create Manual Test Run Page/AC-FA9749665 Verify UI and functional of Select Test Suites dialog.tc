@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA9749665 Verify UI and functional of Select Test Suites dialog</name>
+   <tag>fast-test,ui,p1,createManualTestRun</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>73a4b1b9-1a11-401f-a228-283dc9dffef1</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>975a4776-9d8c-4ae8-a6d3-dc0b9bbecd6e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>975a4776-9d8c-4ae8-a6d3-dc0b9bbecd6e</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

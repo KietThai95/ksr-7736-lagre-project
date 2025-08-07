@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054746 Verify UI of Schedule List</name>
+   <tag>fast-test,ui,p1,executions</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5ecaf95e-6f49-49f5-9999-197db4634563</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>965dc55c-f8ad-41ae-b439-61d3dcd6df98</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>91c12a87-39e9-477d-b770-09c885def92c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>16a43bc6-7bfd-4307-befa-3c237fb73bfb</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>965dc55c-f8ad-41ae-b439-61d3dcd6df98</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>91c12a87-39e9-477d-b770-09c885def92c</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Demo-Bulk-Operation'</defaultValue>
+      <description></description>
+      <id>16a43bc6-7bfd-4307-befa-3c237fb73bfb</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+</TestCaseEntity>

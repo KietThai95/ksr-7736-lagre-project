@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA002230 Verify accessibility of Plans page</name>
+   <tag>fast-test,ui,p1,core-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>94da0410-0744-4eda-89e6-b34d1635ff9f</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c6744a44-e8d9-4f55-b07f-08b14db314bc</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b404da1b-5960-4080-a4ab-d588a15e2316</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>c6744a44-e8d9-4f55-b07f-08b14db314bc</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>b404da1b-5960-4080-a4ab-d588a15e2316</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+</TestCaseEntity>

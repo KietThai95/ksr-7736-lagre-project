@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA01345 Verify UI Permission page</name>
+   <tag>fast-test,ui,p1,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>22ca9100-7f90-4055-81d3-5f08a9df9903</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA057502 Verify UI of metric - test run report page</name>
+   <tag>fast-test,ui,p1,report</tag>
+   <comment></comment>
+   <testCaseGuid>52bbea98-a4a3-450c-8857-c7b44191e4fd</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>8ab3c937-2113-4903-9897-313d4bb6e85b</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value>1-1</value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fc9d4f38-9d56-4afa-a529-b1949048c813</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Admin'</defaultValue>
+      <description></description>
+      <id>fc9d4f38-9d56-4afa-a529-b1949048c813</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

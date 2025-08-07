@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>AC-FA049523</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>2085b0c4-285b-41aa-880f-ff8f4187ad76</dataFileGUID>
+   <dataSourceUrl></dataSourceUrl>
+   <driver>InternalData</driver>
+   <data>Defect+Report false</data>
+   <data>Requirement+Coverage false</data>
+   <data>Test+Execution+Results+Trend true</data>
+   <data>Test+Results+Summary false</data>
+   <data>Test+Results+Distribution false</data>
+   <data>Test+Coverage+by+Configuration true</data>
+   <data>Test+Coverage+Distribution+Top+10+by+Configuration true</data>
+   <data>Test+Executions+Summary+by+Configuration true</data>
+   <data>Test+Results+Trend+by+Test+Run false</data>
+   <data>Test+Runs+Volume+Trend false</data>
+   <data>Test+Runs+Duration+Trend+Daily false</data>
+   <data>Test+Failures+Frequency+Distribution true</data>
+   <data>Test+Executions+Summary+by+Type true</data>
+   <data>Test+Case+Distribution+By+Execution+Status true</data>
+   <data>Open+Defects+Distribution+by+Priority true</data>
+   <data>Defects+Activity+Trend true</data>
+   <data>Open+Defects+Summary+by+Priority false</data>
+   <data>Defects+Activity+Summary true</data>
+   <data>Published+Test+Cases+Distribution+by+Type true</data>
+   <data>Published+Test+Cases+Summary+by+Type false</data>
+   <data>Test+Cases+Publishing+Activity true</data>
+   <data>Test+Cases+Summary+by+Publishing+Status true</data>
+   <data>Requirement+Coverage+Summary false</data>
+   <data>Requirement+Coverage+Trend false</data>
+   <data>Release+readiness false</data>
+   <data>Open+defects false</data>
+   <data>Requirement+coverage false</data>
+   <data>Test+execution+pass+rate false</data>
+   <internalDataColumns>
+      <columnIndex>0</columnIndex>
+      <name>Reports</name>
+      <size>28</size>
+   </internalDataColumns>
+   <internalDataColumns>
+      <columnIndex>1</columnIndex>
+      <name>Exist</name>
+      <size>28</size>
+   </internalDataColumns>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName></sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

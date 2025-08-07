@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST002203 Verify create test case successfully</name>
+   <tag>story-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f643fb83-19a1-4630-93c1-2e9c91c11f56</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7de5e39a-d3b1-44f4-a082-d9344ff79863</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6e5f11b2-ffd1-44ae-93e6-8545d499b419</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d11dfa56-17f7-4fa4-9934-1469a7fc6066</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>7de5e39a-d3b1-44f4-a082-d9344ff79863</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Here is description'</defaultValue>
+      <description></description>
+      <id>6e5f11b2-ffd1-44ae-93e6-8545d499b419</id>
+      <masked>false</masked>
+      <name>description</name>
+   </variable>
+   <variable>
+      <defaultValue>'Here is precondition'</defaultValue>
+      <description></description>
+      <id>d11dfa56-17f7-4fa4-9934-1469a7fc6066</id>
+      <masked>false</masked>
+      <name>precondition</name>
+   </variable>
+</TestCaseEntity>

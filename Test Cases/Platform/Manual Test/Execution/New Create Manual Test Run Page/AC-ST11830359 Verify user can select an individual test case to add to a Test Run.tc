@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST11830359 Verify user can select an individual test case to add to a Test Run</name>
+   <tag>story-test,ui,p1,createManualTestRun</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>523859c4-f2db-49e9-89ab-f29c7ef509dc</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9b5989b5-6b99-418b-b2bd-76b9194c3ead</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>9b5989b5-6b99-418b-b2bd-76b9194c3ead</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

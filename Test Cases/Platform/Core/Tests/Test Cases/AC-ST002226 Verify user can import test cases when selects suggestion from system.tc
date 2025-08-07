@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST002226 Verify user can import test cases when selects suggestion from system</name>
+   <tag>story-test,ui,p2,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f225c44b-d327-4da0-9adb-609d3d13adf0</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a05ba5c1-0e25-4c09-8931-400958b1b83c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>a05ba5c1-0e25-4c09-8931-400958b1b83c</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013459 Verify archive and unarchive ADO project configuration</name>
+   <tag>story-test,ui,p3,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d1ea8312-d0ea-4868-8cef-99111310e5d5</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9fd3c33e-cb2e-4c2a-bce3-7139f292e609</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'TO_Gen3_QA'</defaultValue>
+      <description></description>
+      <id>bee5d024-662f-441c-9da1-4f8128adf0e2</id>
+      <masked>false</masked>
+      <name>projectName</name>
+   </variable>
+</TestCaseEntity>

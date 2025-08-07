@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST049516 Verify the data displayed in test run - tab test files is correct</name>
+   <tag>story-test,ui,p2,test-run</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d8f1e4c0-f2c0-454a-81d3-67aa6997abdd</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>d4354e8a-d6a2-4080-b7cd-c014017a38c6</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value>1-1</value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7f4c6747-a073-48f5-b998-81e8eba00ba0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f89be5eb-e1cf-46a8-9b98-4a05be208119</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f1fb9737-189b-4b4a-be83-d0805a641dcd</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3d67d299-732b-4de9-ab59-12433b190983</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Admin'</defaultValue>
+      <description></description>
+      <id>7f4c6747-a073-48f5-b998-81e8eba00ba0</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'7131'</defaultValue>
+      <description></description>
+      <id>f89be5eb-e1cf-46a8-9b98-4a05be208119</id>
+      <masked>false</masked>
+      <name>testRunId</name>
+   </variable>
+   <variable>
+      <defaultValue>'12345'</defaultValue>
+      <description></description>
+      <id>f1fb9737-189b-4b4a-be83-d0805a641dcd</id>
+      <masked>false</masked>
+      <name>testResultId</name>
+   </variable>
+   <variable>
+      <defaultValue>'API Daily Run'</defaultValue>
+      <description></description>
+      <id>3d67d299-732b-4de9-ab59-12433b190983</id>
+      <masked>false</masked>
+      <name>testRunName</name>
+   </variable>
+</TestCaseEntity>

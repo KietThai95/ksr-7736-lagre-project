@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013479 Verify accessibility of User Details</name>
+   <tag>fast-test,ui,p1,admin-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>94215a38-b35c-4a01-93ca-885cfb2992a7</testCaseGuid>
+</TestCaseEntity>

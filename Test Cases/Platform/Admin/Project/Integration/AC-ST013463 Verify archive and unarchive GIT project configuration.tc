@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013463 Verify archive and unarchive GIT project configuration</name>
+   <tag>story-test,ui,p2,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2b56f5ad-13f7-4108-8c8e-e0c0c74e8eb9</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>67b405a0-d950-4d48-94e9-9c7ffef64028</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Auto Git Katalon'</defaultValue>
+      <description></description>
+      <id>67b405a0-d950-4d48-94e9-9c7ffef64028</id>
+      <masked>false</masked>
+      <name>integrationName</name>
+   </variable>
+</TestCaseEntity>

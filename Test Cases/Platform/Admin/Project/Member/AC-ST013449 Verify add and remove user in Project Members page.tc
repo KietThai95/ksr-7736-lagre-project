@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013449 Verify add and remove user in Project Members page</name>
+   <tag>story-test,ui,p2,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f6da65b0-87e6-4ffb-a80e-bb35a6e1fb1b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>db2cea37-1ebf-4645-a238-02fc7a66085a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'linh.phan@katalon.com'</defaultValue>
+      <description></description>
+      <id>db2cea37-1ebf-4645-a238-02fc7a66085a</id>
+      <masked>false</masked>
+      <name>member</name>
+   </variable>
+</TestCaseEntity>

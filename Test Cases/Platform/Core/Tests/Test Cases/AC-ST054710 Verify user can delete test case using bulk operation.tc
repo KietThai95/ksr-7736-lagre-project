@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST054710 Verify user can delete test case using bulk operation</name>
+   <tag>story-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d46f0ffb-5c4d-4d1c-a803-bdc90dd16cbd</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d6b5a40a-66a8-44fe-9e5e-f67e1140dbfb</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>afc669f0-4f74-4404-ad4c-46f0749ff1d1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>346adcb0-dd56-4bf7-9984-c5726ad08b49</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bbf0f9fe-ab5b-42f0-9b82-9eed51f20540</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1fc9c8c8-2305-4326-b3c4-3605f6ef2655</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e49caed4-6cd5-4456-8855-0577baa526c9</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>d6b5a40a-66a8-44fe-9e5e-f67e1140dbfb</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>afc669f0-4f74-4404-ad4c-46f0749ff1d1</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>346adcb0-dd56-4bf7-9984-c5726ad08b49</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Test Cases/API'</defaultValue>
+      <description></description>
+      <id>bbf0f9fe-ab5b-42f0-9b82-9eed51f20540</id>
+      <masked>false</masked>
+      <name>path</name>
+   </variable>
+   <variable>
+      <defaultValue>'API'</defaultValue>
+      <description></description>
+      <id>1fc9c8c8-2305-4326-b3c4-3605f6ef2655</id>
+      <masked>false</masked>
+      <name>folderName</name>
+   </variable>
+   <variable>
+      <defaultValue>false</defaultValue>
+      <description></description>
+      <id>e49caed4-6cd5-4456-8855-0577baa526c9</id>
+      <masked>false</masked>
+      <name>isDeleted</name>
+   </variable>
+</TestCaseEntity>

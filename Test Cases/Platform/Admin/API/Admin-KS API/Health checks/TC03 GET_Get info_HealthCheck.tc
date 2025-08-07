@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC03 GET_Get info_HealthCheck</name>
+   <tag>api,admin-ks,health-check</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6ee4862f-e89b-4266-bd42-b2cf28dca99b</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,155 @@
+import org.apache.commons.lang.RandomStringUtils
+
+import com.kms.katalon.core.annotation.SetUp
+import com.kms.katalon.core.annotation.TearDown
+
+import katalon.fw.lib.Credential
+import katalon.fw.lib.Page
+import katalon.pages.platform.common.DropdownList
+import katalon.pages.platform.common.HomePage
+import katalon.pages.platform.common.NavBar
+import katalon.pages.platform.common.SignInPage
+import katalon.pages.platform.common.ToastMessage
+import katalon.pages.platform.tests.DeletePopUp
+import katalon.pages.platform.tests.TestCasesPage
+import katalon.services.common.LoginService
+import katalon.services.common.SearchService
+import katalon.services.common.UserService
+import katalon.services.platform.tests.TestFolderService
+import katalon.utilities.DateTimeUtility
+
+'Valid login to Platform'
+Credential user = Page.nav(Credential)
+	.getCredentials()
+	.withRole(role)
+	.inProject("Platform General")
+	.getFirst()
+
+Page.nav(SignInPage).signIn(user.email, user.pwd, user.customDomain, user.accountId)
+
+'Navigate to Test Cases tab'
+Page.nav(HomePage).navigateTo(user.projectId)
+Page.nav(NavBar)
+	.hoverTestsTab()
+	.clickTestCasesTab()
+	.hoverExpand()
+
+'Hover test folder -> Click Kebab menu icon -> Delete option'
+Page.nav(TestCasesPage)
+	.hoverTestFolder(testFolderName)
+	.clickTestFolderKebabMenuIcon(testFolderName)
+Page.nav(DropdownList).clickItem("Delete")
+	
+'Click Delete button'
+Page.nav(DeletePopUp).clickDeleteButton()
+
+'Verify'
+'Toast message is displayed'
+Page.nav(ToastMessage).verifyMessage("Successfully deleted Test Folder '$testFolderName'.")
+
+'Verify'
+'Test folder is deleted'
+Page.nav(TestCasesPage).verifyTestFolderNotVisible(testFolderName)
+
+'Hover test folder -> Click Kebab menu icon -> Delete option'
+Page.nav(TestCasesPage)
+	.hoverTestFolder(deletedTestFolderName)
+	.clickTestFolderKebabMenuIcon(deletedTestFolderName)
+Page.nav(DropdownList).clickItem("Delete")
+	
+'Use API to delete test folder before perform delete action'
+Page.nav(TestFolderService).deleteTestFolder(testProjectId, deletedTestFolderId)
+
+isDeleted = true
+
+'Click Delete button'
+Page.nav(DeletePopUp).clickDeleteButton()
+
+'Verify'
+'Error message is displayed'
+Page.nav(DeletePopUp).verifyErrorMessage("Test folder has been deleted since you last took action. Please reload the page and try again.")
+
+@SetUp
+def setUp() {
+	'Find a user to login'
+	Credential user = Page.nav(Credential)
+		.getCredentials()
+		.withRole(role)
+		.inProject("Platform General")
+		.getFirst()
+		
+	'Login to get the token'
+	Page.nav(LoginService)
+		.loginWithEncryptedPwd(user.email, user.pwd, user.accountId)
+		.getAccessToken()
+		
+	Page.nav(UserService).getRequestHeader(user.projectId)
+		
+	testFolderName = "Test Folder AC-ST002211" + RandomStringUtils.randomNumeric(5) + " " + new DateTimeUtility().getCurrentDateTime()
+	deletedTestFolderName = "Deleted Test Folder AC-ST002211" + RandomStringUtils.randomNumeric(5) + " " + new DateTimeUtility().getCurrentDateTime()
+	
+	testProjectId = Page.nav(SearchService).searchTestProjectByName(testProjectName, Long.parseLong(user.projectId))
+										   .parseResponseBodyToJsonObject()
+										   .content[0].id
+		
+	'Create test folder to delete'
+	'First folder'
+		body = [
+			[
+				"testProjectId": testProjectId,
+				"testEntities": [
+					[
+						"action": "CREATE",
+						"resource": "TEST_FOLDER",
+						"data": [
+							"path": "Test Cases/$testFolderName"
+						]
+					]
+				]
+			]
+		]
+		Page.nav(TestFolderService).create(body)
+	
+	'Second folder'
+		body = [
+			[
+				"testProjectId": testProjectId,
+				"testEntities": [
+					[
+						"action": "CREATE",
+						"resource": "TEST_FOLDER",
+						"data": [
+							"path": "Test Cases/$deletedTestFolderName"
+						]
+					]
+				]
+			]
+		]
+		Page.nav(TestFolderService).create(body)
+	
+		testFolderId = Page.nav(SearchService).searchTestFolderByName(testFolderName, testProjectId, Long.parseLong(user.projectId))
+											  .parseResponseBodyToJsonObject()
+											  .content[0].id
+		
+		deletedTestFolderId = Page.nav(SearchService).searchTestFolderByName(deletedTestFolderName, testProjectId, Long.parseLong(user.projectId))
+													 .parseResponseBodyToJsonObject()
+													 .content[0].id
+}
+
+@TearDown
+def tearDown() {
+	if(isDeleted)
+		return
+	
+	'Find a user to login'
+	Credential user = Page.nav(Credential)
+		.getCredentials()
+		.withRole(role)
+		.inProject("Platform General")
+		.getFirst()
+		
+	'Delete test folder after test'
+	Page.nav(TestFolderService).deleteTestFolder(testProjectId, testFolderId)
+	Page.nav(TestFolderService).deleteTestFolder(testProjectId, deletedTestFolderId)
+}
+	

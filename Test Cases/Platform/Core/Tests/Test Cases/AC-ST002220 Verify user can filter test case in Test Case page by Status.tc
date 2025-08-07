@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST002220 Verify user can filter test case in Test Case page by Status</name>
+   <tag>story-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>30087ed4-2e93-4196-865b-b7cc3393a3bc</testCaseGuid>
+</TestCaseEntity>

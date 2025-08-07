@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA049531 - Verify visual of Configuration Coverage Report</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b184c640-3541-4dd9-bfbf-fadefe9e1f03</testCaseGuid>
+</TestCaseEntity>

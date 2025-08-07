@@ -1,0 +1,30 @@
+"Test Case Name","Status","Description","Precondition","Step Description","Expected Result","Test Data"
+"Verify Login successfully","DRAFT","Login",,"Open https://platform.katalon.com",,
+,,,,"Input username and password",,"test@katalon.com/p@ssw0rd"
+,,,,"Click on Login button","Login successfully",
+"Verify Logout successfully","READY TO REVIEW","Logout","The user is logged in","Click on Avatar in navbar",,
+,,,,"Click on Log out button","Logout successfully",
+"Verify Home Page","IN REVIEW","Home Page",,"Open https://platform.katalon.com",,
+,,,,"Input username and password",,"test@katalon.com/p@ssw0rd"
+,,,,"Click on Login button",,
+,,,,"Click on Home in sidebar","Redirect to Home successfully",
+"Verify Planning Page","PUBLISHED","Planning",,"Open https://platform.katalon.com",,
+,,,,"Input username and password",,"test@katalon.com/p@ssw0rd"
+,,,,"Click on Login button",,
+,,,,"Click on Planning in sidebar","Redirect to Planning successfully",
+"Verify Tests Page","INACTIVE","Tests",,"Open https://platform.katalon.com",,
+,,,,"Input username and password",,"test@katalon.com/p@ssw0rd"
+,,,,"Click on Login button",,
+,,,,"Click on Tests in sidebar","Redirect to Tests successfully",
+"Verify Resources Page !@#","READY TO REVIEW","Resources",,"Open https://platform.katalon.com",,
+,,,,"Input username and password",,"test@katalon.com/p@ssw0rd"
+,,,,"Click on Login button",,
+,,,,"Click on Resources in sidebar","Redirect to Resources successfully",
+"Verify Integration Page",,,"User is logged into the application.","Navigate to the Integration page","The Integration page should load successfully",""
+,,,,"Verify that the page title is 'Integration Settings'","The page title should be 'Integration Settings'",""
+,,,,"Check that the 'Add Integration' button is visible","The 'Add Integration' button should be visible",""
+,,,,"Click on the 'Add Integration' button","The Add Integration modal should open",""
+,,,,"Verify that the modal contains fields for 'Integration Name' and 'API Key'","The modal should contain 'Integration Name' and 'API Key' fields",""
+,,,,"Enter valid data in the 'Integration Name' field","The field should accept input","IntegrationNameExample"
+,,,,"Enter valid data in the 'API Key' field","The field should accept input","APIKeyExample123"
+,,,,"Click the 'Save' button in the modal","The integration should be saved and a success message displayed",""

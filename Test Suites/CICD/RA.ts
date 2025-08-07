@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>RA</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>1</numberOfRerun>
+   <pageLoadTimeout>60</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>ba8aea3d-5108-43a5-98e3-6846b6d825ef</testSuiteGuid>
+   <testCaseLink>
+      <guid>f83fc294-5f3b-4b70-add9-30ad56c7e17e</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Platform/Report/Dashboard/AC-FA049522 Verify default home dashboard</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>f1eebb62-98cd-47f0-8923-d47cf2835b30</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>25e76a26-c550-463a-bd49-5511675fa2a8</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Platform/Report/Dashboard/AC-FA049534 Verify Dashboard Tab Navigation</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>f5180b8d-9044-41b6-bbed-4bc5434f8360</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>8a7914e3-93a5-407e-9fbc-6ede91c47507</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Platform/Report/Dashboard/AC-FA049523 Verify dashboard widget lists</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>70056cb4-d977-4f78-91db-6ebc8ac9e8bd</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

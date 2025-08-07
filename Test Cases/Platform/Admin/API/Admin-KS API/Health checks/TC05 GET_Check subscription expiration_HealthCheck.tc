@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC05 GET_Check subscription expiration_HealthCheck</name>
+   <tag>api,admin-ks,health-check</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cde24c38-d64d-400d-9c8d-bf938f8e422e</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA9749647 Verify dialog appears to confirm the cancellation of Create Manual Test Run</name>
+   <tag>fast-test,ui,p1,createManualTestRun</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>00ac3c6a-f467-4183-ba32-93f88920091d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e891eb1c-ae15-4032-ade1-87dcc50f37f2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>e891eb1c-ae15-4032-ade1-87dcc50f37f2</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

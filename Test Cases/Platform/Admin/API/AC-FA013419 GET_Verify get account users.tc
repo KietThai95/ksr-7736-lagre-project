@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013419 GET_Verify get account users</name>
+   <tag>fast-test,api,p1,user-management</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a2758124-3533-4f89-916f-a1e93542e061</testCaseGuid>
+</TestCaseEntity>

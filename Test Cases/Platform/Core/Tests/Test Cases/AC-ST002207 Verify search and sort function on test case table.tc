@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST002207 Verify search and sort function on test case table</name>
+   <tag>story-test,ui,p2,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2951d454-34d8-45cb-aecd-7385f2fae608</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4644ef29-48e5-49db-93eb-dbef7d4570c4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d8fa8d8e-f692-4dda-9087-8487b3d3fc17</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ca8332a3-a064-4214-9026-5f4bca05a582</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>82fb38b0-fd87-4149-af45-6dfdadf11828</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>4644ef29-48e5-49db-93eb-dbef7d4570c4</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Test Case AC-FA002207'</defaultValue>
+      <description></description>
+      <id>d8fa8d8e-f692-4dda-9087-8487b3d3fc17</id>
+      <masked>false</masked>
+      <name>testCaseName</name>
+   </variable>
+   <variable>
+      <defaultValue>'AC-FA002207'</defaultValue>
+      <description></description>
+      <id>ca8332a3-a064-4214-9026-5f4bca05a582</id>
+      <masked>false</masked>
+      <name>validValue</name>
+   </variable>
+   <variable>
+      <defaultValue>'Invalid'</defaultValue>
+      <description></description>
+      <id>82fb38b0-fd87-4149-af45-6dfdadf11828</id>
+      <masked>false</masked>
+      <name>invalidValue</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,129 @@
+name: Main Deployment Test Flow
+
+on:
+  repository_dispatch:
+    types: ["non"]
+  workflow_dispatch:
+    inputs:
+      configfile:
+        description: "Execution Profile"
+        required: true
+        default: "qa"
+        type: choice
+        options: [staging, qa, production]
+      testsuite:
+        description: "Testsuite"
+        required: true
+        default: APIs Test - P1
+        type: choice
+        options:
+          [
+            APIs Test - P1,
+            APIs Test,
+            Fast Test,
+            Story Test,
+            Feature Test,
+            P1 Test,
+            P2 Test,
+            P3 Test,
+          ]
+      browser:
+        description: "Browser"
+        required: true
+        default: Chrome
+        type: choice
+        options: [Chrome, Firefox, IE, Safari, Edge, Edge Chromium]
+
+jobs:
+  run-tests:
+    concurrency: deploy-count
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Restore deploy-count cache
+        id: cache-restore
+        uses: actions/cache@v4
+        with:
+          path: deploy-count.txt
+          key: deploy-count-cache-${{ github.run_id }}
+          restore-keys: |
+            deploy-count-cache-
+
+      - name: Initialise deploy-count.txt if missing
+        run: |
+          if [ ! -f deploy-count.txt ]; then
+            printf "mt: 0\nra: 0\nadmin: 0\n" > deploy-count.txt
+          fi
+
+      - name: Increment counter based on event
+        if: ${{ github.event_name == 'repository_dispatch' && startsWith(github.event.action, 'run-') && github.event.action != 'run-tests' }}
+        shell: bash
+        run: |
+          ACTION="${{ github.event.action }}"
+          COUNTER=$(echo $ACTION | sed 's/^run-\(.*\)-tests$/\1/')
+          awk -v key="$COUNTER" -F': *' '
+            BEGIN {updated=0}
+            {
+              if ($1 == key) {
+                printf "%s: %d\n", $1, ($2+0) + 1
+                updated=1
+              } else print
+            }
+            END {
+              if (!updated) printf "%s: 1\n", key
+            }
+          ' deploy-count.txt > deploy-count.new
+          mv deploy-count.new deploy-count.txt
+          echo "Updated deploy-count.txt:"
+          cat deploy-count.txt
+
+      - name: Read counters
+        if: ${{ github.event_name == 'repository_dispatch' && github.event.action == 'run-tests' }}
+        id: read-counts
+        run: |
+          mt=$(grep '^mt:' deploy-count.txt | cut -d ':' -f2 | xargs)
+          ra=$(grep '^ra:' deploy-count.txt | cut -d ':' -f2 | xargs)
+          admin=$(grep '^admin:' deploy-count.txt | cut -d ':' -f2 | xargs)
+          echo "mt=$mt" >> $GITHUB_OUTPUT
+          echo "ra=$ra" >> $GITHUB_OUTPUT
+          echo "admin=$admin" >> $GITHUB_OUTPUT
+
+      - name: Execute test when mt >= 10
+        if: ${{ github.event_name == 'repository_dispatch' && github.event.action == 'run-tests' && steps.read-counts.outputs.mt >= 10 }}
+        run: |
+          if [ "$mt" -ge 10 ]; then
+            echo "mt: 0" > deploy-count.txt
+          else
+            echo "mt: $mt" > deploy-count.txt
+          fi
+          echo "Running tests: mt threshold met"
+
+      - name: Execute test when ra >= 10
+        if: ${{ github.event_name == 'repository_dispatch' && github.event.action == 'run-tests' && steps.read-counts.outputs.ra >= 10 }}
+        run: |
+          if [ "$ra" -ge 10 ]; then
+            echo "ra: 0" >> deploy-count.txt
+          else
+            echo "ra: $ra" >> deploy-count.txt
+          fi
+          echo "Running tests: ra threshold met"
+
+      - name: Execute test when ra >= 10
+        if: ${{ github.event_name == 'repository_dispatch' && github.event.action == 'run-tests' && steps.read-counts.outputs.ra >= 10 }}
+        run: |
+          if [ "$ra" -ge 10 ]; then
+            echo "ra: 0" >> deploy-count.txt
+          else
+            echo "ra: $ra" >> deploy-count.txt
+          fi
+          echo "Running tests: ra threshold met"
+
+      - name: Save updated cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: deploy-count.txt
+          key: deploy-count-cache-${{ github.run_id }}

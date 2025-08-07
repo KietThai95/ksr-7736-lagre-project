@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>AC-FA049537</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>2085b0c4-285b-41aa-880f-ff8f4187ad76</dataFileGUID>
+   <dataSourceUrl></dataSourceUrl>
+   <driver>InternalData</driver>
+   <data>Test+Run+Report Test+Execution+Results+Trend+by+Test+Run%2CTest+Run+List STATUS%2CID%2CNAME%2CPROFILE%2CDURATION%2CENVIRONMENT%2CTIME+STARTED%2CTEST+RESULT%2CCONFIGURATION%2CEXECUTOR</data>
+   <data>Failure+Rate Test+Failures+Frequency+Distribution%2CTest+Failures+Summary%2CTest+Case+List ID%2CTEST+CASES%2CLAST+FAILURE%2CFAILED+%2F+TOTAL+RUNS%2CFAILURE+RATE</data>
+   <data>Test+Execution+During+Period+By+Status Test+Execution+Results+Trend%2CTest+Execution+Results+Distribution%2CTest+Executions+Summary+by+Type DATE%2CRESULT+ID%2CTEST+CASE+NAME%2CSTATUS%2CTYPE%2CTESTER%2CDURATION%2CPLATFORM</data>
+   <data>Test+Case+Activity+During+Period+By+Status Test+Cases+Publishing+Activity%2CTest+Cases+Summary+by+Publishing+Status%2CPublished+Test+Cases+Distribution+by+Type CREATE+DATE%2CID%2CTEST+CASE+NAME%2CSTATUS%2CTEST+CASE+TYPE%2CCREATOR</data>
+   <data>Total+Defect+During+Period+By+Status Defects+Activity+Trend%2CDefects+Activity+Summary%2COpen+Defects+Distribution+by+Priority CREATED+AT%2CKEY%2CSUMMARY%2CPRIORITY%2CSTATUS%2CCLOSED+DATE%2CASSIGNEE</data>
+   <data>Configuration+Coverage Test+Coverage+Distribution+Top+10+by+Configuration%2CTest+Executions+Summary+by+Configuration%2CTest+Coverage+Distribution+by+Configuration LATEST+EXECUTED+DATE%2COS%2CBROWSER%2CEXECUTED+TEST+CASES%2CPASSED%2CFAILED%2CPASS+RATE%2CCOVERAGE+RATE</data>
+   <data>Requirement+Coverage Requirement+Coverage%2CRequirement+Coverage+Summary+by+Status ID%2CREQUIREMENT+NAME%2CLINKED+TESTS%2CPUBLISHED+TESTS%2CEXECUTED+TESTS%2CPASSED%2CCOVERAGE+STATUS%2CDEFECTS</data>
+   <internalDataColumns>
+      <columnIndex>0</columnIndex>
+      <name>Reports</name>
+      <size>7</size>
+   </internalDataColumns>
+   <internalDataColumns>
+      <columnIndex>1</columnIndex>
+      <name>Widgets</name>
+      <size>7</size>
+   </internalDataColumns>
+   <internalDataColumns>
+      <columnIndex>2</columnIndex>
+      <name>Table Columns</name>
+      <size>7</size>
+   </internalDataColumns>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName></sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013445 Verify user settings page</name>
+   <tag>fast-test,ui,p1,user-info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>580e9fba-e2fe-4b56-800f-ca770d9c0ec9</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1d00e4f2-5d38-4150-b5ee-30e5d3066235</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d7e39a5c-4221-4261-a404-df323b0a636e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://dev.azure.com/Katalon'</defaultValue>
+      <description></description>
+      <id>1fb50c2a-8210-4965-bdfc-ac8da65ba096</id>
+      <masked>false</masked>
+      <name>integrationUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'Auto Katalon ADO'</defaultValue>
+      <description></description>
+      <id>d7e39a5c-4221-4261-a404-df323b0a636e</id>
+      <masked>false</masked>
+      <name>integrationName</name>
+   </variable>
+</TestCaseEntity>

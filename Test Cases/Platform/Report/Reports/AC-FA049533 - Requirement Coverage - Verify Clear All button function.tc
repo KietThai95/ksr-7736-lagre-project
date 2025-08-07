@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA049533 - Requirement Coverage - Verify Clear All button function</name>
+   <tag>fast-test,ui,p1,report</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>018a14a6-18bb-451d-a07c-41a7c977174a</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>d4354e8a-d6a2-4080-b7cd-c014017a38c6</id>
+      <iterationEntity>
+         <iterationType>RANGE</iterationType>
+         <value>1-1</value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e9654e6f-c7f8-4903-be89-906d2d8093a2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4592ce70-ba30-41b1-8918-372274ee1d0f</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Admin'</defaultValue>
+      <description></description>
+      <id>e9654e6f-c7f8-4903-be89-906d2d8093a2</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Requirement Coverage'</defaultValue>
+      <description></description>
+      <id>4592ce70-ba30-41b1-8918-372274ee1d0f</id>
+      <masked>false</masked>
+      <name>report</name>
+   </variable>
+</TestCaseEntity>

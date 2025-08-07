@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013476 Verify accessibility of Account General</name>
+   <tag>fast-test,ui,p1,admin-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>36b87ee2-6a2f-44ff-a53d-46415e29a1e1</testCaseGuid>
+</TestCaseEntity>

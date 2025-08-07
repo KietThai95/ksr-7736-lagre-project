@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA10124671 Verify user can edit the Schedule Test Run and keep the validation</name>
+   <tag>fast-test,ui,p1,EditScheduledManualTestRun</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cd56b050-d8bb-430e-885f-a18bf346e050</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d2382a00-ee4b-4f15-92f5-a6287cbf6dbc</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>d2382a00-ee4b-4f15-92f5-a6287cbf6dbc</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

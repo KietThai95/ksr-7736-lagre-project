@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013458 Verify create duplicate ADO project configuration</name>
+   <tag>story-test,ui,p2,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8324e18c-e7d6-4117-8484-9ebdad420c84</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4f3df83b-47d3-4c13-adae-de54a33dff87</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bee5d024-662f-441c-9da1-4f8128adf0e2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://dev.azure.com/Katalon'</defaultValue>
+      <description></description>
+      <id>4f3df83b-47d3-4c13-adae-de54a33dff87</id>
+      <masked>false</masked>
+      <name>integrationUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'TO_Gen3_QA'</defaultValue>
+      <description></description>
+      <id>bee5d024-662f-441c-9da1-4f8128adf0e2</id>
+      <masked>false</masked>
+      <name>projectName</name>
+   </variable>
+</TestCaseEntity>

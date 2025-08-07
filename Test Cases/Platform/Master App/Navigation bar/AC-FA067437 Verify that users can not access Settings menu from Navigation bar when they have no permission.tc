@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA067437 Verify that users can not access Settings menu from Navigation bar when they have no permission</name>
+   <tag>fast-test,ui,p1,navigation-bar</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>890b12c6-b30a-4827-8420-93ba432e8789</testCaseGuid>
+</TestCaseEntity>

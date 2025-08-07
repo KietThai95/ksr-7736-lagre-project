@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013431 Verify change account role successfully</name>
+   <tag>story-test,ui,p2,organization</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9019c016-033e-4bbf-9790-a25fb269b9da</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013416 Verify update project name</name>
+   <tag>story-test,ui,p2,organization</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>85f8a369-e583-4b8c-9fc1-5b3ef039494a</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054754 Navigation - Verify Expand widget and URL</name>
+   <tag>fast-test,ui,p1,report</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2ac6bb45-9238-4f78-abf2-d21bc4c39a81</testCaseGuid>
+</TestCaseEntity>

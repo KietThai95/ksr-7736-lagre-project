@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Manual - Smoke Test</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>60</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>b2c1986a-d98e-4322-9841-fbf105adb132</testSuiteGuid>
+   <testCaseLink>
+      <guid>fd054dc7-b367-48f5-a897-6920055925e8</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Platform/Manual Test/Editor/AC-ST044713 Verify text wrapping and multiple line for a celll</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>db3ae7ce-287f-436d-a42a-9eadaf4cae97</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>94d562fe-537f-4bfb-8ce4-b2fafe572976</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Platform/Manual Test/Execution/TestPak/AC-ST044730 Verify that the user can run a new test with TestPak successfully with a status of Failed</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>2ac3be35-f70c-4b57-a423-7227963496e8</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>c78f256e-ef65-431d-896f-afe40d18342f</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Platform/Manual Test/Execution/TestPak/AC-ST044731 Verify that the user can run a new test with TestPak successfully with a status of Incomplete</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>1a8892b1-d563-48dc-9d20-b277b8674cef</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>86fe240b-b20d-4032-ac41-42ae3a536c29</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Platform/Manual Test/Execution/TestPak/AC-ST044732 Verify that the user can run a new test with TestPak successfully with more than 60 test cases</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>cec8b59c-1ca4-46b5-a4f7-114f0729bd64</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>77067fa6-eb06-4924-8d4b-5f6a2b05c2da</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Platform/Manual Test/Execution/TestPak/AC-ST044742 Verify that user can link and unlink an existing defect successfully</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>de96d9b1-c616-4fee-9db0-ae85bab69229</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>a500ae5d-578c-43ad-be14-8cb49033b25a</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

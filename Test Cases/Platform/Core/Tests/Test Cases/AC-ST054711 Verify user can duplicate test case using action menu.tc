@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST054711 Verify user can duplicate test case using action menu</name>
+   <tag>story-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cc42a698-fa55-4a09-92a7-e98c9ee4a085</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>08c9acae-e9a4-475a-b024-714e64ad41df</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0424d9aa-0060-4519-9319-7aab911b6ce8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3bd73ccc-3734-4974-9e66-7d94b3f43186</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>393a77f9-543a-4f7c-bdf4-db44af594ea2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>27dc3a66-26d7-40e8-9267-ba8a69c67848</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>08c9acae-e9a4-475a-b024-714e64ad41df</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>0424d9aa-0060-4519-9319-7aab911b6ce8</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>3bd73ccc-3734-4974-9e66-7d94b3f43186</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Test Case AC-ST054711'</defaultValue>
+      <description></description>
+      <id>393a77f9-543a-4f7c-bdf4-db44af594ea2</id>
+      <masked>false</masked>
+      <name>testCaseName</name>
+   </variable>
+   <variable>
+      <defaultValue>'API'</defaultValue>
+      <description></description>
+      <id>27dc3a66-26d7-40e8-9267-ba8a69c67848</id>
+      <masked>false</masked>
+      <name>folderName</name>
+   </variable>
+</TestCaseEntity>

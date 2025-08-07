@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC13 POST_Activate license_LogicValidation</name>
+   <tag>api,admin-ks,logic-validation</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>04888311-4678-4e34-9a54-4ff346869c99</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013425 GET_Verify get user roles</name>
+   <tag>fast-test,api,p1,role</tag>
+   <comment></comment>
+   <testCaseGuid>3b39174d-5a25-492d-970d-e05a40d89d44</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA057541 Verify the detail of requirement information</name>
+   <tag>fast-test,ui,p1,tests</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>392369ab-032c-4bf3-98d2-f851f1e5525e</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1436ca10-d819-4e1d-8fad-ccfc773adcc9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7db6f29e-42c1-43b5-8484-acb75647d135</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>51ea8122-4e46-4ad6-89c2-fb8e02131da4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e3ce2a40-8255-452b-b71d-3d3e92f1c8c4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3b88c88c-dba5-4b21-be35-9d74f48d369d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>1436ca10-d819-4e1d-8fad-ccfc773adcc9</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>7db6f29e-42c1-43b5-8484-acb75647d135</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Use &lt;Link> to replace &lt;a>'</defaultValue>
+      <description></description>
+      <id>51ea8122-4e46-4ad6-89c2-fb8e02131da4</id>
+      <masked>false</masked>
+      <name>requirementName</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e3ce2a40-8255-452b-b71d-3d3e92f1c8c4</id>
+      <masked>false</masked>
+      <name>testCaseId</name>
+   </variable>
+   <variable>
+      <defaultValue>'AC-FA054740'</defaultValue>
+      <description></description>
+      <id>3b88c88c-dba5-4b21-be35-9d74f48d369d</id>
+      <masked>false</masked>
+      <name>testCaseName</name>
+   </variable>
+</TestCaseEntity>

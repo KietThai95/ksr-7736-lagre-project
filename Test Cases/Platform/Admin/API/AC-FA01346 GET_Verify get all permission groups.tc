@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA01346 GET_Verify get all permission groups</name>
+   <tag>fast-test,api,p1,role</tag>
+   <comment></comment>
+   <testCaseGuid>34a5a523-1768-436b-993c-7fc738d182d0</testCaseGuid>
+</TestCaseEntity>

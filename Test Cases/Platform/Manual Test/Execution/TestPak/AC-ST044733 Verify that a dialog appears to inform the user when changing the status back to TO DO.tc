@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044733 Verify that a dialog appears to inform the user when changing the status back to TO DO</name>
+   <tag>story-test,ui,p1,testpak,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2c37a947-48b7-4981-a00b-94a2788a46ac</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>33823483-a03f-4b1f-85d6-6f3e8ce0dd9e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>33823483-a03f-4b1f-85d6-6f3e8ce0dd9e</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

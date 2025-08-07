@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013452 Verify UI system integration page</name>
+   <tag>fast-test,ui,p1,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b9e5512d-cdeb-412c-b194-9973b364e559</testCaseGuid>
+</TestCaseEntity>

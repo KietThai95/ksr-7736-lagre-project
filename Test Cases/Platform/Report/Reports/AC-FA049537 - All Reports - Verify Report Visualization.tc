@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA049537 - All Reports - Verify Report Visualization</name>
+   <tag>fast-test,ui,p1,report</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>44e013ef-a9aa-4b42-a11d-05734057e352</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>d4354e8a-d6a2-4080-b7cd-c014017a38c6</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value>1-2</value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Reports/Test Cases/AC-FA049537</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d38c8dca-0d49-4b17-95d1-0c7708acae1e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>d4354e8a-d6a2-4080-b7cd-c014017a38c6</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Reports</value>
+      <variableId>cb37bfda-06b0-4b9a-b99e-9ccffbbb948e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>d4354e8a-d6a2-4080-b7cd-c014017a38c6</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Widgets</value>
+      <variableId>39d2c186-4961-4bd1-bbb3-1f35d44ba163</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>d4354e8a-d6a2-4080-b7cd-c014017a38c6</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Table Columns</value>
+      <variableId>edf3a774-d10f-4b15-9296-0c4e594219bc</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Admin'</defaultValue>
+      <description></description>
+      <id>d38c8dca-0d49-4b17-95d1-0c7708acae1e</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Requirement Coverage'</defaultValue>
+      <description></description>
+      <id>cb37bfda-06b0-4b9a-b99e-9ccffbbb948e</id>
+      <masked>false</masked>
+      <name>report</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>39d2c186-4961-4bd1-bbb3-1f35d44ba163</id>
+      <masked>false</masked>
+      <name>widgets</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>edf3a774-d10f-4b15-9296-0c4e594219bc</id>
+      <masked>false</masked>
+      <name>tableColumns</name>
+   </variable>
+</TestCaseEntity>

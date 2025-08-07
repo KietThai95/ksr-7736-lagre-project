@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013487 Verify accessibility of System Integration</name>
+   <tag>fast-test,ui,p1,admin-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>50fd8ceb-17b1-4028-b3dd-4c9bccc8c0de</testCaseGuid>
+</TestCaseEntity>

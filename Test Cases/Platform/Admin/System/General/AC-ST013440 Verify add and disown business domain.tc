@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013440 Verify add and disown business domain</name>
+   <tag>story-test,ui,p2,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>135f831b-fab9-40ec-96ca-473c1aa9b804</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>71a90fe7-62fb-4ed4-9c7d-91b0424ddaa2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'automation.g3.com'</defaultValue>
+      <description></description>
+      <id>71a90fe7-62fb-4ed4-9c7d-91b0424ddaa2</id>
+      <masked>false</masked>
+      <name>domainName</name>
+   </variable>
+</TestCaseEntity>

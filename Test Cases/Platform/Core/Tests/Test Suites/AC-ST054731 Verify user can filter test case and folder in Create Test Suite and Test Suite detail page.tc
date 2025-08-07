@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST054731 Verify user can filter test case and folder in Create Test Suite and Test Suite detail page</name>
+   <tag>story-test,ui,p1,test-suites</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>927a4f46-0f19-49e5-9da1-97044062a0c8</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5b5ab2aa-a970-4270-b47f-78b7d792ed56</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3b6e13b1-c5fd-4e66-afe0-4a66f1780001</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6ff1da59-ef73-4675-a079-94d2eb695378</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a5950d31-f2a6-49ba-a6af-bc1b62c7eba4</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>5b5ab2aa-a970-4270-b47f-78b7d792ed56</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>3b6e13b1-c5fd-4e66-afe0-4a66f1780001</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'QE Automation Katalon'</defaultValue>
+      <description></description>
+      <id>6ff1da59-ef73-4675-a079-94d2eb695378</id>
+      <masked>false</masked>
+      <name>author</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>a5950d31-f2a6-49ba-a6af-bc1b62c7eba4</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST054753 - Requirement Traceability - Export CSV</name>
+   <tag>story-test,ui,p1,report</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5a2cda76-690e-4ec4-a445-03b8284065d7</testCaseGuid>
+</TestCaseEntity>

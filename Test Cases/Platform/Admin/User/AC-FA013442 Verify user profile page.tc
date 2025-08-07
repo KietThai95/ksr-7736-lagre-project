@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013442 Verify user profile page</name>
+   <tag>fast-test,p1,ui,user-info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1f43e5e3-f883-424f-876a-0b6d4795b743</testCaseGuid>
+</TestCaseEntity>

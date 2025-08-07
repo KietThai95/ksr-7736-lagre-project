@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013457 Verify UI Project Integration page</name>
+   <tag>fast-test,ui,p1,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>af651e99-c246-4039-88e4-040f594e1186</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1fb50c2a-8210-4965-bdfc-ac8da65ba096</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0c3732e1-3156-45a2-9482-f06ad1930dab</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>35963fde-7dc7-4596-9df9-8e91a14fb93e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>46443892-05ed-4731-b118-de9f7b8c94e3</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3931dc08-559f-4081-9c1b-e6d18f597640</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://dev.azure.com/Katalon'</defaultValue>
+      <description></description>
+      <id>1fb50c2a-8210-4965-bdfc-ac8da65ba096</id>
+      <masked>false</masked>
+      <name>integrationUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'KatalonStudio_DOJ'</defaultValue>
+      <description></description>
+      <id>0c3732e1-3156-45a2-9482-f06ad1930dab</id>
+      <masked>false</masked>
+      <name>configurationName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Auto Katalon ADO'</defaultValue>
+      <description></description>
+      <id>35963fde-7dc7-4596-9df9-8e91a14fb93e</id>
+      <masked>false</masked>
+      <name>integrationName</name>
+   </variable>
+   <variable>
+      <defaultValue>'TO_Gen3_QA'</defaultValue>
+      <description></description>
+      <id>46443892-05ed-4731-b118-de9f7b8c94e3</id>
+      <masked>false</masked>
+      <name>projectName</name>
+   </variable>
+   <variable>
+      <defaultValue>'TO_Gen3_QA Team'</defaultValue>
+      <description></description>
+      <id>3931dc08-559f-4081-9c1b-e6d18f597640</id>
+      <masked>false</masked>
+      <name>teamName</name>
+   </variable>
+</TestCaseEntity>

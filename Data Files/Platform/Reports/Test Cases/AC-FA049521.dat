@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>AC-FA049521</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>2085b0c4-285b-41aa-880f-ff8f4187ad76</dataFileGUID>
+   <dataSourceUrl></dataSourceUrl>
+   <driver>InternalData</driver>
+   <data>Configuration+Coverage+Analysis 1 Coverage+Analysis Analyze+test+execution+coverage+across+different+platforms%2C+browsers%2C+and+devices.+Identify+well-tested+and+under-tested+environments%2C+ensuring+critical+user+configurations+receive+adequate+validation.</data>
+   <data>Requirement+Traceability 2 Coverage+Analysis Analyze+the+end-to-end+testing+status+by+tracing+requirements+through+linked+test+cases%2C+their+execution+results%2C+and+associated+defects.</data>
+   <data>Requirements+Coverage+Analysis 3 Coverage+Analysis Analyze+requirement+coverage%2C+including+linked+test+cases%2C+execution+status%2C+and+pass+rates.+Identify+requirements+with+insufficient+testing.</data>
+   <data>Defect+Status+Analysis 4 Quality+Assessment Analyze+the+current+distribution+of+defects+by+status%2C+priority%2C+and+severity.+Defaults+to+show+unresolved+defects.</data>
+   <data>Defects+Activity+Analysis 5 Quality+Assessment Analyze+defect+creation%2C+closure%2C+and+overall+status+over+a+selected+period.+Identifies+trends+in+defect+activity+and+the+distribution+of+open+defects+by+priority.</data>
+   <data>Test+Failures+Analysis 6 Quality+Assessment Analyze+test+failure+patterns+and+identify+problematic+test+cases.+Shows+the+distribution+of+test+case+failure+rates+and+details+for+individual+test+cases.</data>
+   <data>Test+Cases+Publishing+Activity+Analysis 7 Test+Case+Management Analyze+the+publishing+activity+of+test+cases.+Tracks+the+number+of+test+cases+in+each+publishing+status+%28e.g.%2C+Draft%2C+Review%2C+Published%29+over+time.</data>
+   <data>Test+Case+Status+Analysis 8 Test+Execution+Analysis Analyze+the+current+status+of+test+cases+based+on+their+latest+execution+results.+Identify+test+cases+that+require+attention+%28e.g.%2C+failing%2C+blocked%29.</data>
+   <data>Test+Results+Analysis 9 Test+Execution+Analysis Analyze+test+execution+outcomes+of+per+test+case%2C+including+passed%2C+failed%2C+blocked%2C+and+other+statuses.+Identify+areas+with+high+failure+rates+and+trends+over+time.</data>
+   <data>Test+Runs+Analysis 10 Test+Execution+Analysis Analyze+test+run+completion+status%2C+execution+results%2C+and+overall+success+rates.+Identify+trends+in+test+run+performance.</data>
+   <internalDataColumns>
+      <columnIndex>0</columnIndex>
+      <name>Reports</name>
+      <size>10</size>
+   </internalDataColumns>
+   <internalDataColumns>
+      <columnIndex>1</columnIndex>
+      <name>Order</name>
+      <size>10</size>
+   </internalDataColumns>
+   <internalDataColumns>
+      <columnIndex>2</columnIndex>
+      <name>Category</name>
+      <size>10</size>
+   </internalDataColumns>
+   <internalDataColumns>
+      <columnIndex>3</columnIndex>
+      <name>Description</name>
+      <size>10</size>
+   </internalDataColumns>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName></sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

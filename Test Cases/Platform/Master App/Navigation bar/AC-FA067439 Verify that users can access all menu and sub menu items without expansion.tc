@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA067439 Verify that users can access all menu and sub menu items without expansion</name>
+   <tag>fast-test,ui,p1,navigation-bar</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d1b4e4f9-92ad-447d-b1d4-e86b6a228044</testCaseGuid>
+</TestCaseEntity>

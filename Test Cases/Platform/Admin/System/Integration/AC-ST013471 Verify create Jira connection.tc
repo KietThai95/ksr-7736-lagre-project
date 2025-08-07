@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013471 Verify create Jira connection</name>
+   <tag>story-test,ui,p2,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1270a97b-b9bf-4ba7-8397-2e126b478e86</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a664d141-8fc2-4652-864c-57ba7f6d82ed</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0bee0b63-93e0-4ef4-aaa1-8b8bcbc38890</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'A while back I needed to count the amount of letter'</defaultValue>
+      <description></description>
+      <id>a664d141-8fc2-4652-864c-57ba7f6d82ed</id>
+      <masked>false</masked>
+      <name>exceed50chars</name>
+   </variable>
+   <variable>
+      <defaultValue>'njDLI/Ywcr9miOWmXLYeNCUz05BoMq3ftU9Ge16vFQz0FxT8sqXyUCk1nkEKITnZy5fOrPFp70qQuDZ420p3Frc1GkgerWoLdHycI/rtw+7dmdqvTXLe10SblDyYRNFhM0x0WalVgzhZ5pd1kIMufmG1+bQ2PhlKEG2rmP7Rectj37Fn/CoN7nw7FEcJjYhaYmpn/3t5AkLF0rOrWlLwtkmVOwQeInO6PuiONi99nO8Qz9ojaTnnrqJb3jwejZxYf5IhnImtPkY='</defaultValue>
+      <description></description>
+      <id>0bee0b63-93e0-4ef4-aaa1-8b8bcbc38890</id>
+      <masked>false</masked>
+      <name>encryptedToken</name>
+   </variable>
+</TestCaseEntity>

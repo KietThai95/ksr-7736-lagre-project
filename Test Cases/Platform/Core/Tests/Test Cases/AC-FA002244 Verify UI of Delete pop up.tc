@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA002244 Verify UI of Delete pop up</name>
+   <tag>fast-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bcd2614a-c77f-439f-abac-5f45d8ddf91b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3536907f-6bc4-4f7d-b674-6a4cf5c821ca</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c0a7f0e8-7dc7-4939-8535-e98df1e228c4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0a1041ea-a91b-4998-8e81-cdb1d70091b2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>3536907f-6bc4-4f7d-b674-6a4cf5c821ca</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>c0a7f0e8-7dc7-4939-8535-e98df1e228c4</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'API'</defaultValue>
+      <description></description>
+      <id>0a1041ea-a91b-4998-8e81-cdb1d70091b2</id>
+      <masked>false</masked>
+      <name>folderName</name>
+   </variable>
+</TestCaseEntity>

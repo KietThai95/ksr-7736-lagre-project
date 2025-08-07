@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST002208 Verify user can rename test folder using action menu</name>
+   <tag>story-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5713bfd2-6395-4a63-95d0-d677c2fd1204</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>e7f6dd60-994d-462c-a7f9-6312bef06a81</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Tests/Test Cases/AC-ST002208</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ee385d59-8f57-4763-8fda-d4d7318ca93c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>e7f6dd60-994d-462c-a7f9-6312bef06a81</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>invalidName</value>
+      <variableId>672a8c43-8507-4764-83ab-f1e03aa43ae4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>e7f6dd60-994d-462c-a7f9-6312bef06a81</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>errorMessage</value>
+      <variableId>016b8e63-392d-4ac8-a0f0-15d5f1c85535</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9159994a-95a7-4fbe-83b5-a7a154c0711b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>ee385d59-8f57-4763-8fda-d4d7318ca93c</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>672a8c43-8507-4764-83ab-f1e03aa43ae4</id>
+      <masked>false</masked>
+      <name>invalidName</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>016b8e63-392d-4ac8-a0f0-15d5f1c85535</id>
+      <masked>false</masked>
+      <name>errorMessage</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>9159994a-95a7-4fbe-83b5-a7a154c0711b</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+</TestCaseEntity>

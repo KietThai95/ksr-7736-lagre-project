@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013433 Verify add projects to user and remove project user</name>
+   <tag>story-test,ui,p2,organization</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7fc2686d-ced6-4f6d-b5a4-a4986038c9f9</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1f1a3442-cc48-4e35-83dc-d88c897cb26a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'myautomationmail+1@katalon.com'</defaultValue>
+      <description></description>
+      <id>1f1a3442-cc48-4e35-83dc-d88c897cb26a</id>
+      <masked>false</masked>
+      <name>emailUser</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,68 @@
+name: Manual Increase Deploy Count
+
+on:
+  workflow_dispatch:
+    inputs:
+      counter:
+        description: 'Which counter to increase (mt, ra, admin)'
+        required: true
+        type: choice
+        options: [mt, ra, admin]
+      increaseBy:
+        description: 'How much to increase (default: 1)'
+        required: false
+        default: '1'
+
+jobs:
+  increase-counter:
+    # serialise concurrent runs so two jobs don’t try to bump the file at once
+    concurrency: deploy-count
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Restore deploy-count cache
+      id: cache-restore
+      uses: actions/cache@v4
+      with:
+        path: deploy-count.txt
+        key: deploy-count-cache-${{ github.run_id }}
+        restore-keys: |
+          deploy-count-cache-
+
+    - name: Initialise deploy-count.txt if missing
+      run: |
+        if [ ! -f deploy-count.txt ]; then
+          printf "mt: 0\nra: 0\nadmin: 0\n" > deploy-count.txt
+        fi
+
+    - name: Increase selected counter
+      shell: bash
+      env:
+        COUNTER: ${{ inputs.counter }}
+        INC: ${{ inputs.increaseBy }}
+      run: |
+        awk -v key="$COUNTER" -v inc="$INC" -F': *' '
+          BEGIN {updated=0}
+          {
+            if ($1 == key) {
+              printf "%s: %d\n", $1, ($2+0) + inc
+              updated=1
+            } else print
+          }
+          END {
+            if (!updated) printf "%s: %d\n", key, inc
+          }
+        ' deploy-count.txt > deploy-count.new
+        mv deploy-count.new deploy-count.txt
+        echo "Updated deploy-count.txt:"
+        cat deploy-count.txt
+
+    - name: Save updated cache
+      if: always()
+      uses: actions/cache/save@v4
+      with:
+        path: deploy-count.txt
+        key: deploy-count-cache-${{ github.run_id }}

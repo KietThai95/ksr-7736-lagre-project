@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013464 Verify update REPO project configuration</name>
+   <tag>story-test,ui,p2,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>989105ae-2302-495d-81d9-31172f5d0c2d</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>e38444c1-0de9-4874-8c05-c89cca7d48b1</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Admin/AC-ST013464</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>e38444c1-0de9-4874-8c05-c89cca7d48b1</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Project Name</value>
+      <variableId>d6b9ebdd-86ff-4144-a1f0-39bdd4367a02</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Auto Git Katalon'</defaultValue>
+      <description></description>
+      <id>d6b9ebdd-86ff-4144-a1f0-39bdd4367a02</id>
+      <masked>false</masked>
+      <name>projectName</name>
+   </variable>
+</TestCaseEntity>

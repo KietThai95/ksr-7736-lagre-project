@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA049538 Verify UI of report library page - Grid View</name>
+   <tag>fast-test,ui,p1,report,smoke,prod</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>96c97b6c-ce4c-4b05-afa1-2bfe7fd9175b</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>e97c26d8-91a9-41af-8949-be0fd0769e03</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3b7989de-8de2-471f-a2f9-bc4341901e05</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Test Lead'</defaultValue>
+      <description></description>
+      <id>3b7989de-8de2-471f-a2f9-bc4341901e05</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

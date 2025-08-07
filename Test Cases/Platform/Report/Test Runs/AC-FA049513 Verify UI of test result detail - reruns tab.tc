@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA049513 Verify UI of test result detail - reruns tab</name>
+   <tag>fast-test,ui,p1,test-run</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>989a07a4-2c24-4f61-ad82-fdda5d8c8611</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>d4354e8a-d6a2-4080-b7cd-c014017a38c6</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value>1-1</value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a706b45e-ec4a-4956-88b6-fc05bc010325</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4a8efa8c-2ae2-4471-8987-d761896c05a1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3986143d-066f-4b39-9534-3e33947e8d81</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Admin'</defaultValue>
+      <description></description>
+      <id>a706b45e-ec4a-4956-88b6-fc05bc010325</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'7131'</defaultValue>
+      <description></description>
+      <id>4a8efa8c-2ae2-4471-8987-d761896c05a1</id>
+      <masked>false</masked>
+      <name>testRunId</name>
+   </variable>
+   <variable>
+      <defaultValue>'12345'</defaultValue>
+      <description></description>
+      <id>3986143d-066f-4b39-9534-3e33947e8d81</id>
+      <masked>false</masked>
+      <name>testResultId</name>
+   </variable>
+</TestCaseEntity>

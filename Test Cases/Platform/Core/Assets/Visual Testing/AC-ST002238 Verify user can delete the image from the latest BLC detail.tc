@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST002238 Verify user can delete the image from the latest BLC detail</name>
+   <tag>story-test,ui,p2,visual-testing</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5d15965b-28e3-4d60-ab98-ac38d4a2be84</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>37f12c65-d49f-4699-a16a-390098dd4526</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fc955f25-76de-4d9f-86a3-4e35743d6cb8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0a1aa550-b9cf-4d9f-ac94-d9c3b825c4b1</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>37f12c65-d49f-4699-a16a-390098dd4526</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>fc955f25-76de-4d9f-86a3-4e35743d6cb8</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>0a1aa550-b9cf-4d9f-ac94-d9c3b825c4b1</id>
+      <masked>false</masked>
+      <name>BLCName</name>
+   </variable>
+</TestCaseEntity>

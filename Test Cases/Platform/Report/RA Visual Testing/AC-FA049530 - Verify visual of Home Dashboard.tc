@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA049530 - Verify visual of Home Dashboard</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b5bed1e7-187a-4838-bc3f-17e74b37949b</testCaseGuid>
+</TestCaseEntity>

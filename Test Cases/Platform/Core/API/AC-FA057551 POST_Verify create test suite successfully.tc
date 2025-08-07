@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA057551 POST_Verify create test suite successfully</name>
+   <tag>fast-test,api,p2,platform</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dae3183d-5e40-4992-a8c3-86fd63c32d41</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e8ea0ae8-860c-457a-be2b-b20daad0b587</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5d331c7d-1afc-48a5-83d2-d6855507ea85</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3e774bd5-6b4a-412d-b83d-a2ef3524d4f4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7a30799d-a7fa-4b37-a806-c644dde8d9d3</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>e8ea0ae8-860c-457a-be2b-b20daad0b587</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>5d331c7d-1afc-48a5-83d2-d6855507ea85</id>
+      <masked>false</masked>
+      <name>testProjectId</name>
+   </variable>
+   <variable>
+      <defaultValue>'Test Case 057551'</defaultValue>
+      <description></description>
+      <id>3e774bd5-6b4a-412d-b83d-a2ef3524d4f4</id>
+      <masked>false</masked>
+      <name>testCaseName</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>7a30799d-a7fa-4b37-a806-c644dde8d9d3</id>
+      <masked>false</masked>
+      <name>testCaseId</name>
+   </variable>
+</TestCaseEntity>

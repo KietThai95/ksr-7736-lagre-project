@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA01341 Verify navigation system in Admin</name>
+   <tag>fast-test,ui,p1,admin</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d3996abb-1545-4e2e-8962-0be61f8d02b2</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>eec775c0-dcb6-4718-80d8-7dd0eaeb0fc4</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Admin/AC-ST01347</testDataId>
+   </testDataLinks>
+</TestCaseEntity>

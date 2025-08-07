@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST054744 Verify that user can create defect</name>
+   <tag>story-test,ui,p1,defects</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>25b4e481-5f05-4b11-93e6-8dda6cb9581a</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>b39d6c67-b245-44d3-926a-25f769db3265</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Reports/Test Cases/AC-ST054743</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>b39d6c67-b245-44d3-926a-25f769db3265</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>role</value>
+      <variableId>46757a9f-2ddc-44ea-9304-c8ea8dd9a15e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>b39d6c67-b245-44d3-926a-25f769db3265</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>project</value>
+      <variableId>e80f3a11-a433-4570-9c63-f9e58fb372a4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>b39d6c67-b245-44d3-926a-25f769db3265</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>almType</value>
+      <variableId>60f9ac1e-0051-4bea-b78a-e4c83eece1ac</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>46757a9f-2ddc-44ea-9304-c8ea8dd9a15e</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e80f3a11-a433-4570-9c63-f9e58fb372a4</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>60f9ac1e-0051-4bea-b78a-e4c83eece1ac</id>
+      <masked>false</masked>
+      <name>almType</name>
+   </variable>
+</TestCaseEntity>

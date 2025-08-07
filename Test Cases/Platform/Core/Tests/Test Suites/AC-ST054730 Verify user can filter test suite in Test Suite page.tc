@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST054730 Verify user can filter test suite in Test Suite page</name>
+   <tag>story-test,ui,p1,test-suites</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9658ab62-d119-4d4d-bd10-fe6f5c6773c9</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>32ca9f55-dfba-4fa8-abf9-4b9f9d077c1c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>142fa5c0-7605-45a3-9914-eb4b9cb71422</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>32ca9f55-dfba-4fa8-abf9-4b9f9d077c1c</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'QE Automation Katalon'</defaultValue>
+      <description></description>
+      <id>142fa5c0-7605-45a3-9914-eb4b9cb71422</id>
+      <masked>false</masked>
+      <name>author</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA044711 POST_Verify create test step</name>
+   <tag>fast-test,api,p2,manual-test-case</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fe49b56c-0c94-4c85-9445-8ad5d41dd342</testCaseGuid>
+</TestCaseEntity>

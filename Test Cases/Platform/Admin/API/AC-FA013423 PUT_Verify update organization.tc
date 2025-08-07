@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013423 PUT_Verify update organization</name>
+   <tag>fast-test,api,p2,org-management</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f2ad33f0-5674-498b-b0dd-da0bae7a2592</testCaseGuid>
+</TestCaseEntity>

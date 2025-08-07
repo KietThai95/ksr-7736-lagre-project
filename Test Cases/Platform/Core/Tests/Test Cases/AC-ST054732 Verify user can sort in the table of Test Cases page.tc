@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST054732 Verify user can sort in the table of Test Cases page</name>
+   <tag>story-test,ui,p2,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f19d843c-b6a7-4338-82d5-9f75ef552b22</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>858109d4-77ce-4209-afab-2beb23b39f71</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>db9cd1fc-672b-43b4-b9ee-e0bc71ea117f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2e9f8a95-d4b6-4583-95e9-d5789282fb36</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ec8672cc-0242-4eb5-a245-691a50f501d7</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>858109d4-77ce-4209-afab-2beb23b39f71</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>db9cd1fc-672b-43b4-b9ee-e0bc71ea117f</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>2e9f8a95-d4b6-4583-95e9-d5789282fb36</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Test Cases/API'</defaultValue>
+      <description></description>
+      <id>ec8672cc-0242-4eb5-a245-691a50f501d7</id>
+      <masked>false</masked>
+      <name>testCasePath</name>
+   </variable>
+</TestCaseEntity>

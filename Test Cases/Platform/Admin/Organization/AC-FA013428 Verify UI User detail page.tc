@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013428 Verify UI User detail page</name>
+   <tag>fast-test,ui,p1,organization</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e270a2a1-cac2-45f7-98b7-369ab5e0c71f</testCaseGuid>
+</TestCaseEntity>

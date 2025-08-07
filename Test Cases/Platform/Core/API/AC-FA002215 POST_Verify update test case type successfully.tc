@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA002215 POST_Verify update test case type successfully</name>
+   <tag>fast-test,api,p2,platform</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b7ab7643-8e19-44a9-ba07-806f84431052</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3b567a5d-cbf1-418d-832b-232995254d0f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>83f07490-9043-42af-8107-2742f36781f6</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>3b567a5d-cbf1-418d-832b-232995254d0f</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Test Cases/API'</defaultValue>
+      <description></description>
+      <id>83f07490-9043-42af-8107-2742f36781f6</id>
+      <masked>false</masked>
+      <name>path</name>
+   </variable>
+</TestCaseEntity>

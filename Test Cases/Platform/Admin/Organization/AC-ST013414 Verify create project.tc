@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013414 Verify create project</name>
+   <tag>story-test,ui,p2,organization</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ec89d4f6-e151-4912-be93-a6792a97ae3a</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7dcdc846-99e5-4988-88a0-0d490007c9f2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b92baaea-0c26-4981-92f9-97273d0ddc0f</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'This is description of new project'</defaultValue>
+      <description></description>
+      <id>7dcdc846-99e5-4988-88a0-0d490007c9f2</id>
+      <masked>false</masked>
+      <name>description</name>
+   </variable>
+   <variable>
+      <defaultValue>'-1'</defaultValue>
+      <description></description>
+      <id>b92baaea-0c26-4981-92f9-97273d0ddc0f</id>
+      <masked>false</masked>
+      <name>projectId</name>
+   </variable>
+</TestCaseEntity>

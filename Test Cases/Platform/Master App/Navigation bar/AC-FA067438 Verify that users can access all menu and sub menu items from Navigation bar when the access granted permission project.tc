@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA067438 Verify that users can access all menu and sub menu items from Navigation bar when the access granted permission project</name>
+   <tag>fast-test,ui,p1,navigation-bar</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0476481c-fd00-41d9-87be-d91864cac5c9</testCaseGuid>
+</TestCaseEntity>

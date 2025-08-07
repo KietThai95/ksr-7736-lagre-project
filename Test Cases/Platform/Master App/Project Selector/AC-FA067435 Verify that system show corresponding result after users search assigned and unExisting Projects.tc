@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA067435 Verify that system show corresponding result after users search assigned and unExisting Projects</name>
+   <tag>fast-test,ui,p1,projectSelector</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>82e49601-bed6-42a1-86ec-80968e1bfc2b</testCaseGuid>
+</TestCaseEntity>

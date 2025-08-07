@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013492 Verify archive and unarchive JIRA project configuration</name>
+   <tag>story-test,ui,p3,project,integration</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b71a043e-c423-4163-8118-100050fa27ad</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8f4bfab3-961e-4ba2-9503-231970621b0a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'KatOne'</defaultValue>
+      <description></description>
+      <id>bee5d024-662f-441c-9da1-4f8128adf0e2</id>
+      <masked>false</masked>
+      <name>projectName</name>
+   </variable>
+</TestCaseEntity>

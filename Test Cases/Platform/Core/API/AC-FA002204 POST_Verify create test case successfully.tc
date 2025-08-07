@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA002204 POST_Verify create test case successfully</name>
+   <tag>fast-test,api,p2,platform</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0b5877d9-b591-4528-845f-916f5e21779c</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6c667187-748e-4623-8dbd-accae5bae248</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Test Cases/API'</defaultValue>
+      <description></description>
+      <id>6c667187-748e-4623-8dbd-accae5bae248</id>
+      <masked>false</masked>
+      <name>path</name>
+   </variable>
+</TestCaseEntity>

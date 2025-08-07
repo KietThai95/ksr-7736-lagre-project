@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST002221 Verify user can filter test case in Test Case page by Author</name>
+   <tag>story-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3b9fff74-5836-4a89-a1cc-e610be2d9458</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>24a04fa0-0e22-4f1c-afae-5a60593a63f7</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'QE Automation Katalon'</defaultValue>
+      <description></description>
+      <id>24a04fa0-0e22-4f1c-afae-5a60593a63f7</id>
+      <masked>false</masked>
+      <name>author</name>
+   </variable>
+</TestCaseEntity>

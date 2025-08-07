@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA059726 POST_Verify K1 SignIn</name>
+   <tag>fast-test,api,p1,backend</tag>
+   <comment></comment>
+   <testCaseGuid>bedd2efd-1295-4b0b-b387-103cf0d71206</testCaseGuid>
+</TestCaseEntity>

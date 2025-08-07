@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013438 Verify UI Project details page</name>
+   <tag>fast-test,ui,p1,organization</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>81b8f085-2b33-4e80-81f8-d4f8a541b280</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA049536 Verify UI of report library page - List View</name>
+   <tag>fast-test,ui,p1,report,smoke,prod</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>abdf7796-0c43-422f-ad88-718e0e599446</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>e97c26d8-91a9-41af-8949-be0fd0769e03</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6de4a1ed-80e2-4f71-95ba-7cb58461bb1c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Test Lead'</defaultValue>
+      <description></description>
+      <id>6de4a1ed-80e2-4f71-95ba-7cb58461bb1c</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

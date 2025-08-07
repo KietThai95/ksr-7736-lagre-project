@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054742 Verify UI of report defect</name>
+   <tag>fast-test,ui,p1,defects</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a25526db-f8f8-4482-9e2a-a32a11ca49ba</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>4ca90d53-c304-4bc9-a990-90dc6f847a55</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Reports/Test Cases/AC-FA054742</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>4ca90d53-c304-4bc9-a990-90dc6f847a55</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>project</value>
+      <variableId>586b0c65-e130-4b23-b0bf-536faa70e178</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>4ca90d53-c304-4bc9-a990-90dc6f847a55</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>role</value>
+      <variableId>d1785312-8dd3-4e1f-87f8-a8944622f91e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>260602c0-d515-4d9b-bdde-fb42ab36dccf</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>586b0c65-e130-4b23-b0bf-536faa70e178</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>d1785312-8dd3-4e1f-87f8-a8944622f91e</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Project ADO Basic'</defaultValue>
+      <description></description>
+      <id>260602c0-d515-4d9b-bdde-fb42ab36dccf</id>
+      <masked>false</masked>
+      <name>prjAdoWithoutBugItem</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>PERF-0547001 Requirement Traceability</name>
+   <tag>performance,ui,p1,report</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d9b127b5-bfdc-4f3e-a889-33c1af7b6a7c</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e3c2b0e2-2097-43cf-8318-7ffc1fc25d71</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Requirement Traceability'</defaultValue>
+      <description></description>
+      <id>e3c2b0e2-2097-43cf-8318-7ffc1fc25d71</id>
+      <masked>false</masked>
+      <name>reportName</name>
+   </variable>
+</TestCaseEntity>

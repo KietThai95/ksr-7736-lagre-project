@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA0398 Verify home page</name>
+   <tag>fast-test,ui,p2,component</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>67ed6403-4ac4-4897-8d86-47882fb8916c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA067436 Verify that users can see the navigation bar then expand, collapse it success</name>
+   <tag>fast-test,ui,p1,navigation-bar</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>87dcc2ff-1a8d-4310-9917-a2bce6ce405f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA067431 Verify that users can view the Project selector after logging in success</name>
+   <tag>fast-test,ui,p1,projectSelector</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0d50cc12-70e1-4cc6-9739-6876484cd269</testCaseGuid>
+</TestCaseEntity>

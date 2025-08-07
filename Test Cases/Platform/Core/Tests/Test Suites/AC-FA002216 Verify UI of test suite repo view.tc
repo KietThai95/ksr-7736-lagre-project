@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA002216 Verify UI of test suite repo view</name>
+   <tag>fast-test,ui,p1,test-suites</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6bc79407-8116-4d09-94a6-52b6028536d6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ef98e933-5b6a-4b5e-8374-9d0456d93ffc</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>201b9b6d-2a84-4d50-9ddc-7b6144359f87</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7d278f30-1f6e-4efc-982e-bcd0365525be</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Sample Git Repo'</defaultValue>
+      <description></description>
+      <id>ef98e933-5b6a-4b5e-8374-9d0456d93ffc</id>
+      <masked>false</masked>
+      <name>repoName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Data-driven'</defaultValue>
+      <description></description>
+      <id>201b9b6d-2a84-4d50-9ddc-7b6144359f87</id>
+      <masked>false</masked>
+      <name>subFolderName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>7d278f30-1f6e-4efc-982e-bcd0365525be</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

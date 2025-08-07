@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054715 Verify UI of Rename pop up</name>
+   <tag>fast-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fcc6536e-0fd1-46f5-b114-4e9202e03e16</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7cad281b-f3bd-425c-807d-c40d18d31ca9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3efb8110-5a2d-4c18-9149-82fbb938d7d0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ccb73612-e797-4d83-8327-bbc4ef8264a1</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>7cad281b-f3bd-425c-807d-c40d18d31ca9</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>3efb8110-5a2d-4c18-9149-82fbb938d7d0</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'API'</defaultValue>
+      <description></description>
+      <id>ccb73612-e797-4d83-8327-bbc4ef8264a1</id>
+      <masked>false</masked>
+      <name>folderName</name>
+   </variable>
+</TestCaseEntity>

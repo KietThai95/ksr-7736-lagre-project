@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044710 Verify navigation between cell by Tab</name>
+   <tag>story-test,ui,p1,editor,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cdd83829-b217-4dc4-9cd2-76cc35add499</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7309c64d-8a89-43d0-bd6b-e7a49863c6b6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5ecbbf8e-c6cf-4daf-a2aa-4b5a31335364</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>7309c64d-8a89-43d0-bd6b-e7a49863c6b6</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'0'</defaultValue>
+      <description></description>
+      <id>5ecbbf8e-c6cf-4daf-a2aa-4b5a31335364</id>
+      <masked>false</masked>
+      <name>rowId</name>
+   </variable>
+</TestCaseEntity>

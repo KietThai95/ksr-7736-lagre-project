@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044747 Verify that the user can generate test cases from partially clarified requirements</name>
+   <tag>story-test,ui,p1,ai,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>77c0529c-5b92-4220-9bcd-2b45a4b77ab7</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0644ff6c-55d2-4af7-9c73-51b79814bc19</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b72df50c-5d48-47ef-9fb2-58a5a21df240</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>0644ff6c-55d2-4af7-9c73-51b79814bc19</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'TPX2-66'</defaultValue>
+      <description></description>
+      <id>b72df50c-5d48-47ef-9fb2-58a5a21df240</id>
+      <masked>false</masked>
+      <name>existingDefect</name>
+   </variable>
+</TestCaseEntity>

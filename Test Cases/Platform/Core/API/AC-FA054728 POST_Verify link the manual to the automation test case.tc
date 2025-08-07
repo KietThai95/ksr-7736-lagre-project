@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054728 POST_Verify link the manual to the automation test case</name>
+   <tag>fast-test,api,p2,platform</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d68e8e99-910f-4071-82fd-70cecc01983f</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>da81393c-d8a5-4938-bbbf-c3fdd9374aca</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>08d69444-4776-460b-bbdc-8314b9655c77</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>da81393c-d8a5-4938-bbbf-c3fdd9374aca</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Test Cases/API'</defaultValue>
+      <description></description>
+      <id>08d69444-4776-460b-bbdc-8314b9655c77</id>
+      <masked>false</masked>
+      <name>testCasePath</name>
+   </variable>
+</TestCaseEntity>

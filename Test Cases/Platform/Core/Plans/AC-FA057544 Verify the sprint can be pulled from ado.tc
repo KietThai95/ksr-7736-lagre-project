@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA057544 Verify the sprint can be pulled from ado</name>
+   <tag>story-test,ui,p1,plans</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a3b77797-4677-4e4d-87cb-4032e67867e5</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>62371eb8-f2b7-42a1-9c35-5b0d38dde72c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>db077d2e-4d95-4d8d-8888-fe1dcbcc6f00</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3be627c8-ac6c-4be8-8fd7-b467a89c8344</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>62371eb8-f2b7-42a1-9c35-5b0d38dde72c</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>db077d2e-4d95-4d8d-8888-fe1dcbcc6f00</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'CoreTestProject_ScrumProcess'</defaultValue>
+      <description></description>
+      <id>3be627c8-ac6c-4be8-8fd7-b467a89c8344</id>
+      <masked>false</masked>
+      <name>adoProject</name>
+   </variable>
+</TestCaseEntity>

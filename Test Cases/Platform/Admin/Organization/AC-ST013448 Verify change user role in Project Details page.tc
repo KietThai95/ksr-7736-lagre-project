@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013448 Verify change user role in Project Details page</name>
+   <tag>story-test,ui,p2,organization</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3b148e94-2329-412e-b459-374b690798c0</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fef6740f-27a6-4862-ad69-adf4ca07c12e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>fef6740f-27a6-4862-ad69-adf4ca07c12e</id>
+      <masked>false</masked>
+      <name>memberEmail</name>
+   </variable>
+</TestCaseEntity>

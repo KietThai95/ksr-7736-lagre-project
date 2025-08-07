@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST06101 Verify upload app on Application page</name>
+   <tag>story-test,ui,p2,testcloud</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e52e1430-a20d-4499-a709-4ba5da53ee11</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2f5cd02e-d012-4ecd-92cd-d75861e94435</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Prj Quality Engineering - Native app'</defaultValue>
+      <description></description>
+      <id>2f5cd02e-d012-4ecd-92cd-d75861e94435</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+</TestCaseEntity>

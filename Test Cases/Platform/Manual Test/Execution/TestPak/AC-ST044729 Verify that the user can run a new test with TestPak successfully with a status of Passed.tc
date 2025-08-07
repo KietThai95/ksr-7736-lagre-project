@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044729 Verify that the user can run a new test with TestPak successfully with a status of Passed</name>
+   <tag>story-test,ui,p1,testpak,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>06aa5efe-0c27-4a34-97ab-7a9ec50ca28a</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a8aea85b-f9f7-4cb1-8f35-10531ed89126</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>a8aea85b-f9f7-4cb1-8f35-10531ed89126</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+</TestCaseEntity>

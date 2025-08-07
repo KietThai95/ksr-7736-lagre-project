@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013484 Verify accessibility of Project Member</name>
+   <tag>fast-test,ui,p1,admin-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d95bbaa3-7c0e-479b-b727-6bb6af53ee5f</testCaseGuid>
+</TestCaseEntity>

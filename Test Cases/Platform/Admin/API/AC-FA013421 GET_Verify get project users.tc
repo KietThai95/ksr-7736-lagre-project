@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013421 GET_Verify get project users</name>
+   <tag>fast-test,api,p2,user-management</tag>
+   <comment></comment>
+   <testCaseGuid>fd41e7a4-991b-46d4-8220-5cfee48db8b0</testCaseGuid>
+</TestCaseEntity>

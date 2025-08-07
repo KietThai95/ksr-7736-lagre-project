@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013478 Verify accessibility of Organization Management</name>
+   <tag>fast-test,ui,p1,admin-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cfd809b9-ef42-4e3a-bdf0-1822ae4e2e03</testCaseGuid>
+</TestCaseEntity>

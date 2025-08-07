@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST054735 Verify import test case successfully</name>
+   <tag>story-test,ui,p1,test-cases</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7a882646-357f-4446-a0e4-7423610491b3</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>619a8d0b-ebe4-4ac9-86eb-d3336b26277a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>297b1b3c-cf23-4407-8e54-a6cca3fc7095</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a6bf2b4e-a7f0-4743-b028-187ffdebf739</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>185071a2-0ced-4868-9af6-c3c90a6bc934</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>619a8d0b-ebe4-4ac9-86eb-d3336b26277a</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>297b1b3c-cf23-4407-8e54-a6cca3fc7095</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>a6bf2b4e-a7f0-4743-b028-187ffdebf739</id>
+      <masked>false</masked>
+      <name>testFolderName</name>
+   </variable>
+   <variable>
+      <defaultValue>'QE Automation Katalon'</defaultValue>
+      <description></description>
+      <id>185071a2-0ced-4868-9af6-c3c90a6bc934</id>
+      <masked>false</masked>
+      <name>author</name>
+   </variable>
+</TestCaseEntity>

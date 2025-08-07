@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST054719 Verify create test suite successfully</name>
+   <tag>story-test,ui,p1,test-suites</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c5859d21-7ad2-4f9b-9cd4-0359d4dd6276</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1476b0b3-532c-4b48-8c7e-5651c6389fff</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b6f60a2f-f295-4171-9870-cdf9d1e3eb26</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>edfd0e0e-4ece-4bf0-ac43-af68e30f8a11</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cc62eb26-d960-4235-897b-76d4ad06f734</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>1476b0b3-532c-4b48-8c7e-5651c6389fff</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>b6f60a2f-f295-4171-9870-cdf9d1e3eb26</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Katalon Cloud'</defaultValue>
+      <description></description>
+      <id>edfd0e0e-4ece-4bf0-ac43-af68e30f8a11</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Demo-Bulk-Operation'</defaultValue>
+      <description></description>
+      <id>cc62eb26-d960-4235-897b-76d4ad06f734</id>
+      <masked>false</masked>
+      <name>repoName</name>
+   </variable>
+</TestCaseEntity>

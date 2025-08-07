@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA01342 GET_Verify get roles and permissions successfully</name>
+   <tag>fast-test,api,p1,admin</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e795388d-20af-40f1-8c3c-b66389951be3</testCaseGuid>
+</TestCaseEntity>

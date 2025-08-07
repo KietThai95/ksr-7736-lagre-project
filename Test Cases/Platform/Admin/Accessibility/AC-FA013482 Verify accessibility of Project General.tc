@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013482 Verify accessibility of Project General</name>
+   <tag>fast-test,ui,p1,admin-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>04db702f-1702-4f7c-ab6d-ebb2ef7a3c0f</testCaseGuid>
+</TestCaseEntity>

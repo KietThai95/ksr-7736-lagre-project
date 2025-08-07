@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA002229 Verify accessibility of Requirement Detail page</name>
+   <tag>fast-test,ui,p1,core-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1313b211-9096-4763-a2bd-9dae03cff6c0</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4d39640e-6c66-49e9-b88e-b012307588d4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e4a57150-970b-401f-a2ec-e7351101f8da</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1003af40-30d7-4e6a-868e-d6fa17ef8035</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7e7e1a09-591e-4850-b60b-7c77149fb2eb</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>028d073d-2749-4636-8601-f6bbd0273c48</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>4d39640e-6c66-49e9-b88e-b012307588d4</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>e4a57150-970b-401f-a2ec-e7351101f8da</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Use &lt;Link> to replace &lt;a>'</defaultValue>
+      <description></description>
+      <id>1003af40-30d7-4e6a-868e-d6fa17ef8035</id>
+      <masked>false</masked>
+      <name>requirementName</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>7e7e1a09-591e-4850-b60b-7c77149fb2eb</id>
+      <masked>false</masked>
+      <name>testCaseId</name>
+   </variable>
+   <variable>
+      <defaultValue>'AC-FA002229'</defaultValue>
+      <description></description>
+      <id>028d073d-2749-4636-8601-f6bbd0273c48</id>
+      <masked>false</masked>
+      <name>testCaseName</name>
+   </variable>
+</TestCaseEntity>

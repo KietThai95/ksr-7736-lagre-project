@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA04442 GET_Verify available testcloud environment api</name>
+   <tag>fast-test,api,p1,testcloud</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8a106dc8-964a-4c18-a347-61ce4fa4a899</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054747 Verify UI of Automated Schedule Creation</name>
+   <tag>fast-test,ui,p1,executions</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2e5ee049-12fc-4d36-9d83-1622789d5d03</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1f0ca1d0-2b5f-42d4-b834-c2b1148b4e29</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7ddf57fb-7293-4814-9856-7feedc6579b7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cc9c07d3-9870-4dbc-a605-77ec25a437b9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>97797174-ed20-4f69-b4c5-c95b04531e13</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>1f0ca1d0-2b5f-42d4-b834-c2b1148b4e29</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'Platform General'</defaultValue>
+      <description></description>
+      <id>7ddf57fb-7293-4814-9856-7feedc6579b7</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+   <variable>
+      <defaultValue>'Create Automated Test Run'</defaultValue>
+      <description></description>
+      <id>cc9c07d3-9870-4dbc-a605-77ec25a437b9</id>
+      <masked>false</masked>
+      <name>testRunType</name>
+   </variable>
+   <variable>
+      <defaultValue>'QE Automation Katalon'</defaultValue>
+      <description></description>
+      <id>97797174-ed20-4f69-b4c5-c95b04531e13</id>
+      <masked>false</masked>
+      <name>userName</name>
+   </variable>
+</TestCaseEntity>

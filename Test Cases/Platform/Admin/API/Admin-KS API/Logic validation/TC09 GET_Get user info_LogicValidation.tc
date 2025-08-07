@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC09 GET_Get user info_LogicValidation</name>
+   <tag>api,admin-ks,logic-validation</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ca4f990a-467a-48dd-b15a-42376a8b2321</testCaseGuid>
+</TestCaseEntity>

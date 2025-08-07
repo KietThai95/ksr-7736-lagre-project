@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013472 Verify create duplicate JIRA project configuration</name>
+   <tag>story-test,ui,p2,project</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>46ef9d4d-f82c-4e24-943a-da41bcadead9</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>204d2e01-a790-4610-8564-e7cdbae375aa</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2137208e-32f0-4be1-8a60-bebab383fa6a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://katalon.atlassian.net'</defaultValue>
+      <description></description>
+      <id>204d2e01-a790-4610-8564-e7cdbae375aa</id>
+      <masked>false</masked>
+      <name>integrationUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'KatOne'</defaultValue>
+      <description></description>
+      <id>2137208e-32f0-4be1-8a60-bebab383fa6a</id>
+      <masked>false</masked>
+      <name>projectName</name>
+   </variable>
+</TestCaseEntity>

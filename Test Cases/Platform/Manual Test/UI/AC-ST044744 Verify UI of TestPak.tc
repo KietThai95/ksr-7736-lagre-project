@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044744 Verify UI of TestPak</name>
+   <tag>fast-test,ui,p1,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>89b0d00f-5171-4e7c-baa3-5973a563c895</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>13e65169-62d1-4cc1-be46-d1842b2c56ea</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f280be23-11ba-4bce-a4f0-e4dd9eb0a63b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>36d791db-a86d-4cbf-a046-8934088d7659</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>13e65169-62d1-4cc1-be46-d1842b2c56ea</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'MTT-5 Test 5'</defaultValue>
+      <description></description>
+      <id>f280be23-11ba-4bce-a4f0-e4dd9eb0a63b</id>
+      <masked>false</masked>
+      <name>existingDefect</name>
+   </variable>
+   <variable>
+      <defaultValue>'Test'</defaultValue>
+      <description></description>
+      <id>36d791db-a86d-4cbf-a046-8934088d7659</id>
+      <masked>false</masked>
+      <name>title</name>
+   </variable>
+</TestCaseEntity>

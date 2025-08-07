@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013461 Verify create REPO connection</name>
+   <tag>story-test,ui,p2,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>17c6e14b-ed02-4ab7-81e5-06be1170eb68</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>65dc5763-9fb6-48b5-8902-ef3f51db28df</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Admin/AC-ST013461</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9da6f8c9-b7ef-443d-bbc5-fd4964186e46</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>65dc5763-9fb6-48b5-8902-ef3f51db28df</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Encrypted Token</value>
+      <variableId>e2edb6f3-39dd-48e2-a576-e5da359762d8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>65dc5763-9fb6-48b5-8902-ef3f51db28df</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Integration Type</value>
+      <variableId>0fc88c88-bf01-4a5a-8ad3-e70ff66bce8e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>65dc5763-9fb6-48b5-8902-ef3f51db28df</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Org Url</value>
+      <variableId>5c4b3153-c9c2-46e6-8ee3-1162cbc13940</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'A while back I needed to count the amount of letter'</defaultValue>
+      <description></description>
+      <id>9da6f8c9-b7ef-443d-bbc5-fd4964186e46</id>
+      <masked>false</masked>
+      <name>exceed50chars</name>
+   </variable>
+   <variable>
+      <defaultValue>'Lu91I5OjkjoFmth7sv/EKlJlpqkiUtMjIEFyaWd0XvFOHAnxd25CHhr1j68y40yy'</defaultValue>
+      <description></description>
+      <id>e2edb6f3-39dd-48e2-a576-e5da359762d8</id>
+      <masked>false</masked>
+      <name>encryptedToken</name>
+   </variable>
+   <variable>
+      <defaultValue>'GITHUB'</defaultValue>
+      <description></description>
+      <id>0fc88c88-bf01-4a5a-8ad3-e70ff66bce8e</id>
+      <masked>false</masked>
+      <name>integrationType</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://github.com/katalon-studio'</defaultValue>
+      <description></description>
+      <id>5c4b3153-c9c2-46e6-8ee3-1162cbc13940</id>
+      <masked>false</masked>
+      <name>orgUrl</name>
+   </variable>
+</TestCaseEntity>

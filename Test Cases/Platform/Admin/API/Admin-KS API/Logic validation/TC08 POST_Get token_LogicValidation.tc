@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC08 POST_Get token_LogicValidation</name>
+   <tag>api,admin-ks,logic-validation</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5f37fdef-026a-4fb1-b8dd-98c9fe09b415</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST049518 Verify the data displayed in test result detail is correct</name>
+   <tag>story-test,ui,p2,test-run</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8607c57f-02c7-49ed-8bb1-912de115ea14</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>d4354e8a-d6a2-4080-b7cd-c014017a38c6</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value>1-1</value>
+      </iterationEntity>
+      <testDataId>Data Files/Common/Project Roles</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>747250c2-8dae-42ce-9f8a-43bd82fbde88</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d3418247-e79f-4f2e-ad82-80176ff69591</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c3dad09d-983a-40d4-9c92-4a1ffaa67674</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3a85f203-a128-4f1c-81ab-f8119d4befe9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>96422585-d107-46ef-a714-1e1449e81ac2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Admin'</defaultValue>
+      <description></description>
+      <id>747250c2-8dae-42ce-9f8a-43bd82fbde88</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'7131'</defaultValue>
+      <description></description>
+      <id>d3418247-e79f-4f2e-ad82-80176ff69591</id>
+      <masked>false</masked>
+      <name>testRunId</name>
+   </variable>
+   <variable>
+      <defaultValue>'12345'</defaultValue>
+      <description></description>
+      <id>c3dad09d-983a-40d4-9c92-4a1ffaa67674</id>
+      <masked>false</masked>
+      <name>testResultId</name>
+   </variable>
+   <variable>
+      <defaultValue>'API Daily Run'</defaultValue>
+      <description></description>
+      <id>3a85f203-a128-4f1c-81ab-f8119d4befe9</id>
+      <masked>false</masked>
+      <name>testRunName</name>
+   </variable>
+   <variable>
+      <defaultValue>'A002F - Basic API - Verify Valid Input'</defaultValue>
+      <description></description>
+      <id>96422585-d107-46ef-a714-1e1449e81ac2</id>
+      <masked>false</masked>
+      <name>testResultName</name>
+   </variable>
+</TestCaseEntity>

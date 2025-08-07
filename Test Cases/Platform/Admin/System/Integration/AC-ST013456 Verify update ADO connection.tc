@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013456 Verify update ADO connection</name>
+   <tag>stor-test,ui,p2,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>73026153-351d-47f7-85c6-30a035e12b0e</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1a590a32-ad5b-4825-b93f-36d0d4d15055</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bbe613fd-9c31-4680-81da-eeceb79d5e49</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>58d37fdf-eb3d-43e5-9fcf-355ac81f5030</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cdfc0a90-ec0a-4757-a120-10ed2738c48b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Auto Katalon ADO'</defaultValue>
+      <description></description>
+      <id>41b94aa3-5535-4016-8007-a9308a0409aa</id>
+      <masked>false</masked>
+      <name>ADOName</name>
+   </variable>
+   <variable>
+      <defaultValue>'ADO connection test for Automation'</defaultValue>
+      <description></description>
+      <id>bbe613fd-9c31-4680-81da-eeceb79d5e49</id>
+      <masked>false</masked>
+      <name>description</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>58d37fdf-eb3d-43e5-9fcf-355ac81f5030</id>
+      <masked>false</masked>
+      <name>connectionId</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>cdfc0a90-ec0a-4757-a120-10ed2738c48b</id>
+      <masked>false</masked>
+      <name>accountId</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013455 Verify disconnect and reconnect ALM connection</name>
+   <tag>story-test,ui,p1,system</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>68c9b54a-1b93-421f-a1d0-1388dd37fdf0</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>e2f39cae-ef38-4697-9b8e-b27f2b6db170</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Platform/Admin/AC-ST013455</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>e2f39cae-ef38-4697-9b8e-b27f2b6db170</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Connection Name</value>
+      <variableId>41b94aa3-5535-4016-8007-a9308a0409aa</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>e2f39cae-ef38-4697-9b8e-b27f2b6db170</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Connection Type</value>
+      <variableId>03fbfb9e-fc8c-45b1-b360-ca84f7b2fac4</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Auto Katalon ADO'</defaultValue>
+      <description></description>
+      <id>41b94aa3-5535-4016-8007-a9308a0409aa</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+   <variable>
+      <defaultValue>'Azure DevOps'</defaultValue>
+      <description></description>
+      <id>03fbfb9e-fc8c-45b1-b360-ca84f7b2fac4</id>
+      <masked>false</masked>
+      <name>integrationType</name>
+   </variable>
+</TestCaseEntity>

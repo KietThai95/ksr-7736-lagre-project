@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044742 Verify that user can link and unlink an existing defect successfully</name>
+   <tag>story-test,ui,p1,testpak,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c7a9a170-81c8-4f43-8ecd-68f569d2461d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>de96d9b1-c616-4fee-9db0-ae85bab69229</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a500ae5d-578c-43ad-be14-8cb49033b25a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>de96d9b1-c616-4fee-9db0-ae85bab69229</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'MTT-11'</defaultValue>
+      <description></description>
+      <id>a500ae5d-578c-43ad-be14-8cb49033b25a</id>
+      <masked>false</masked>
+      <name>existingDefect</name>
+   </variable>
+</TestCaseEntity>

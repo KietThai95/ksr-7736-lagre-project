@@ -1,0 +1,26 @@
+plugins {
+  id 'java-library'
+  id "com.katalon.gradle-plugin" version "0.1.1"
+}
+
+repositories {
+  mavenCentral()
+}
+
+dependencies {
+  implementation 'com.github.fslev:json-compare:2.21'
+}
+
+// Ensure Keywords are compiled first
+compileGroovy {
+  dependsOn compileJava
+}
+
+// Configure source sets to include Keywords directory
+sourceSets {
+  main {
+    groovy {
+      srcDirs = ['Keywords', 'Include/scripts/groovy']
+    }
+  }
+}

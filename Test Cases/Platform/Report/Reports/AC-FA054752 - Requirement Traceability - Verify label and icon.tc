@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054752 - Requirement Traceability - Verify label and icon</name>
+   <tag>fast-test,ui,p1,report</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>de11e92c-eac9-4d89-8bcf-d48ccaea6bc3</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013468 Verify create, update, delete personal access token</name>
+   <tag>story-test,ui,p3,user-info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d12f4f82-1ee3-4711-bd7a-ef27e2b899d6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>23e59aa8-64ab-4fc0-b7e9-9b3f4feedd38</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>79004d47-aa31-4683-9487-e370d3c5a5bc</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2a8ca3f5-9519-492a-9ed7-071adef5bad0</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Auto Katalon GIT'</defaultValue>
+      <description></description>
+      <id>23e59aa8-64ab-4fc0-b7e9-9b3f4feedd38</id>
+      <masked>false</masked>
+      <name>integrationName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Lu91I5OjkjoFmth7sv/EKlJlpqkiUtMjIEFyaWd0XvFOHAnxd25CHhr1j68y40yy'</defaultValue>
+      <description></description>
+      <id>79004d47-aa31-4683-9487-e370d3c5a5bc</id>
+      <masked>false</masked>
+      <name>encryptedToken</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://github.com/katalon-studio'</defaultValue>
+      <description></description>
+      <id>2a8ca3f5-9519-492a-9ed7-071adef5bad0</id>
+      <masked>false</masked>
+      <name>integrationUrl</name>
+   </variable>
+</TestCaseEntity>

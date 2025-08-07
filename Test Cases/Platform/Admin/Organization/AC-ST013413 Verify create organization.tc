@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST013413 Verify create organization</name>
+   <tag>story-test,ui,p2,organization</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8684fa3d-1357-4a27-801c-d89b0e1326c1</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>91143e60-c578-47df-8706-9a48bef635f3</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'linh.phan@katalon.com'</defaultValue>
+      <description></description>
+      <id>91143e60-c578-47df-8706-9a48bef635f3</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+</TestCaseEntity>

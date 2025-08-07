@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044748 Verify that the user can accept once or accept all test cases</name>
+   <tag>story-test,ui,p1,ai,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8d25ee77-19ac-475f-84f6-00e292ccb126</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fa48f292-a135-434f-9328-6e1778b65152</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>15d63f81-75f4-4b18-b66e-656506298d5a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>fa48f292-a135-434f-9328-6e1778b65152</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'TPX2-66'</defaultValue>
+      <description></description>
+      <id>15d63f81-75f4-4b18-b66e-656506298d5a</id>
+      <masked>false</masked>
+      <name>existingDefect</name>
+   </variable>
+</TestCaseEntity>

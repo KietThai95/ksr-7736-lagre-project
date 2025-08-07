@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA054751 - Requirement Traceability - Verify UI</name>
+   <tag>fast-test,ui,p1,report</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6637d8b8-b2da-44ae-887a-76d5964b6199</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA04441 GET_Verify get mobile devices api</name>
+   <tag>fast-test,api,p1,testcloud</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>97bd971c-6422-4e8e-a51f-bef3be85fa33</testCaseGuid>
+</TestCaseEntity>

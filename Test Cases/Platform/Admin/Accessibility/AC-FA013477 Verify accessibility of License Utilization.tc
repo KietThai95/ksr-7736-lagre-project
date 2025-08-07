@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013477 Verify accessibility of License Utilization</name>
+   <tag>fast-test,ui,p1,admin-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4afa8a79-ad57-43cd-a6f0-a7aacc2bccc0</testCaseGuid>
+</TestCaseEntity>

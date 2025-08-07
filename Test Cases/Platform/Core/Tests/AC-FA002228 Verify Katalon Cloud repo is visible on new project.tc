@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA002228 Verify Katalon Cloud repo is visible on new project</name>
+   <tag>fast-test,ui,p1,tests</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0f5df35a-ee1f-4b4e-b44f-63096ef4063a</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>49c9115e-5b5e-4e57-879d-96b3aa1e4af0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f7dc99a8-2ca1-436c-84f5-71fe01efd3a2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>49c9115e-5b5e-4e57-879d-96b3aa1e4af0</id>
+      <masked>false</masked>
+      <name>newProjectName</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>f7dc99a8-2ca1-436c-84f5-71fe01efd3a2</id>
+      <masked>false</masked>
+      <name>projectId</name>
+   </variable>
+</TestCaseEntity>

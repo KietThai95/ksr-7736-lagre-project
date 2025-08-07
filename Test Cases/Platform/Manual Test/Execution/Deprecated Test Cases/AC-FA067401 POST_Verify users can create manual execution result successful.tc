@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA067401 POST_Verify users can create manual execution result successful</name>
+   <tag>fast-test,api,p2,manualtest</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f39b4f3f-0611-4559-acc9-8f06d8ef935c</testCaseGuid>
+</TestCaseEntity>

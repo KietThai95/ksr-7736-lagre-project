@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST044750 Verify that the user can cancel session generating test cases</name>
+   <tag>story-test,ui,p1,ai,mt</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>830cb0fc-29b7-4a98-a4d3-91efe7565483</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>17e918ae-1c2c-4d6a-baf4-9bbe2c6d7588</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>384b9776-e0bb-46a9-9732-df2af01e133d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Owner'</defaultValue>
+      <description></description>
+      <id>17e918ae-1c2c-4d6a-baf4-9bbe2c6d7588</id>
+      <masked>false</masked>
+      <name>role</name>
+   </variable>
+   <variable>
+      <defaultValue>'TPX2-66'</defaultValue>
+      <description></description>
+      <id>384b9776-e0bb-46a9-9732-df2af01e133d</id>
+      <masked>false</masked>
+      <name>existingDefect</name>
+   </variable>
+</TestCaseEntity>

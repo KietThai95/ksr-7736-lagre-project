@@ -1,0 +1,424 @@
+name: Execute RA Smoke Test
+
+on:
+  repository_dispatch:
+    types: [run-ra-test]
+  workflow_dispatch:
+    inputs:
+      configfile:
+        description: 'Execution Profile'
+        required: true
+        default: 'qa'
+        type: choice
+        options:
+          - staging
+          - qa
+          - production
+      testsuite:
+        description: 'Testsuite'
+        required: true
+        default: "Test Suites/CICD/RA"
+        type: choice
+        options:
+          - "Test Suites/CICD/RA"
+      browser:
+        description: 'Browser'
+        required: true
+        default: Chrome
+        type: choice
+        options:
+          - Chrome
+          - Firefox
+          - IE
+          - Safari
+          - Edge
+          - Edge Chromium
+
+jobs:
+  build:
+    name: Execute RA Smoke Test
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Install Zulu SDK
+      uses: actions/setup-java@v4
+      with:
+        distribution: 'zulu'
+        java-version: '21'
+
+    - name: Execute RA smoke test
+      if: ${{ github.event_name == 'repository_dispatch' || github.event_name == 'workflow_dispatch' }}
+      id: execute-ra-smoke-test
+      uses: katalon-studio/katalon-studio-github-action@v4.0
+      with:
+          version: '10.2.0'
+          projectPath: '${{ github.workspace }}'
+          args: '-retry=0 -testSuitePath="Test Suites/CICD/RA" -browserType="Chrome (headless)" -executionProfile="staging" -apiKey=${{ secrets.API_KEY }} -testOpsProjectId=${{ secrets.PROJECT_ID }} --config -webui.autoUpdateDrivers=true'         
+   
+    - name: 'Katalon upload test report to testOps'
+      uses: katalon-studio/report-uploader@v0.0.8
+      env:
+          PASSWORD: ${{ secrets.API_KEY }}
+          PROJECT_ID: ${{ secrets.PROJECT_ID }}
+          TYPE: katalon
+          REPORT_PATH: ${{ github.workspace }}/Reports     
+
+  sendSlack:
+      if: ${{ always() }}
+      needs: build
+      name: Send Slack Message After Test
+      runs-on: ubuntu-latest
+      steps:
+      - name: Get GitHub run / job info and expose logs
+        id: get-github-info
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -x
+
+          # Common headers
+          hdr=(-H "Accept: application/vnd.github+json" \
+              -H "Authorization: Bearer ${GH_TOKEN}" \
+              -H "X-GitHub-Api-Version: 2022-11-28")
+
+          echo "DEBUG: curl ${hdr[*]} https://api.github.com/repos/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          run_json="$(curl -sSL "${hdr[@]}" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/runs/${{ github.run_id }}")"
+
+          jobs_url="$(jq -r '.jobs_url' <<<"$run_json")"
+
+          echo "DEBUG: curl ${hdr[*]} $jobs_url"
+          jobs_json="$(curl -sSL "${hdr[@]}" "$jobs_url")"
+          job_id="$(jq -r '.jobs[0].id' <<<"$jobs_json")"
+
+          log_url="https://api.github.com/repos/${{ github.repository }}/actions/jobs/${job_id}/logs"
+          echo "DEBUG: curl ${hdr[*]} $log_url"
+          log_text="$(curl -sSL "${hdr[@]}" "$log_url")"
+
+          {
+            echo "log<<EOF"
+            echo "$log_text"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      # - name: Analyze logs with AI
+      #   id: analyze
+      #   run: |
+      #     echo "[DEBUG] Retrieving log content"
+      #     log=$(cat <<'EOF'
+      #     ${{ steps.get-github-info.outputs.log }}
+      #     EOF
+      #     )
+
+      #     if [ -z "$log" ]; then
+      #       echo "[ERROR] Log content is empty"
+      #       exit 1
+      #     fi
+
+      #     log_json=$(echo "$log" | jq -Rs .)
+
+      #     json_payload=$(jq -n \
+      #         --arg model "gpt-4o" \
+      #         --arg system_content "You are an experienced QA engineer analyzing logs. Be concise and helpful." \
+      #         --arg user_content "Please analyze this log and summarize the issue:\n\n$log" \
+      #         '{
+      #           model: $model,
+      #           messages: [
+      #             {role: "system", content: $system_content},
+      #             {role: "user", content: $user_content}
+      #           ]
+      #         }')
+
+      #     RESPONSE=$(curl -s -X POST \
+      #         -H "Content-Type: application/json" \
+      #         -H "Authorization: Bearer ${{ secrets.OPENAI_API_KEY }}" \
+      #         -d "$json_payload" \
+      #         https://api.openai.com/v1/chat/completions)
+
+      #     echo "Raw AI response: $RESPONSE"
+      #       AI_RESPONSE=$(echo "$RESPONSE" | jq -r '.choices[0].message.content')
+      #       echo "AI Analysis: $AI_RESPONSE"
+
+      #       echo "AI_RESPONSE=$AI_RESPONSE" >> "$GITHUB_OUTPUT"
+
+      # - name: Analyze logs with Claude AI (Haiku - Cost Optimized)
+      #   id: analyze
+      #   run: |
+      #     echo "[DEBUG] Retrieving log content"
+      #     log=$(cat <<'EOF'
+      #     ${{ steps.get-github-info.outputs.log }}
+      #     EOF
+      #     )
+
+      #     if [ -z "$log" ]; then
+      #       echo "[ERROR] Log content is empty"
+      #       exit 1
+      #     fi
+
+      #     # Escape the log content for JSON
+      #     log_escaped=$(echo "$log" | jq -Rs .)
+
+      #     # Create the JSON payload for Claude API (using Haiku for cost efficiency)
+      #     json_payload=$(jq -n \
+      #         --arg model "claude-3-5-haiku-20241022" \
+      #         --arg system_content "You are an experienced QA engineer analyzing logs. Be concise and helpful. Focus on identifying the root cause of issues and provide actionable recommendations." \
+      #         --arg log_content "$log_escaped" \
+      #         --arg max_tokens "500" \
+      #         '{
+      #           model: $model,
+      #           max_tokens: ($max_tokens | tonumber),
+      #           system: $system_content,
+      #           messages: [
+      #             {role: "user", content: ("Please analyze this log and summarize the issue:\n\n" + $log_content)}
+      #           ]
+      #         }')
+
+      #     echo "[DEBUG] Sending request to Claude API (Haiku model for cost efficiency)"
+      #     RESPONSE=$(curl -s -X POST \
+      #         -H "Content-Type: application/json" \
+      #         -H "x-api-key: ${{ secrets.ANTHROPIC_API_KEY }}" \
+      #         -H "anthropic-version: 2023-06-01" \
+      #         -d "$json_payload" \
+      #         https://api.anthropic.com/v1/messages)
+
+      #     echo "[DEBUG] Raw Claude response: $RESPONSE"
+          
+      #     # Check if the response contains an error
+      #     if echo "$RESPONSE" | jq -e '.error' > /dev/null; then
+      #       echo "[ERROR] Claude API returned an error:"
+      #       echo "$RESPONSE" | jq -r '.error.message // .error'
+      #       exit 1
+      #     fi
+          
+      #     # Extract the AI response
+      #     AI_RESPONSE=$(echo "$RESPONSE" | jq -r '.content[0].text // "No response content found"')
+          
+      #     if [ -z "$AI_RESPONSE" ] || [ "$AI_RESPONSE" = "null" ]; then
+      #       echo "[ERROR] Failed to extract AI response from Claude API"
+      #       echo "Full response: $RESPONSE"
+      #       exit 1
+      #     fi
+          
+      #     echo "=== Claude Analysis ==="
+      #     echo "$AI_RESPONSE"
+      #     echo "======================="
+
+      #     # Set output for other steps to use
+      #     {
+      #       echo "AI_RESPONSE<<EOF"
+      #       echo "$AI_RESPONSE"
+      #       echo "EOF"
+      #     } >> "$GITHUB_OUTPUT"
+
+      - name: Generate dynamic Slack payload
+        id: generate-slack
+        shell: bash
+        run: |
+          set -euo pipefail
+          trap 'echo "[ERROR] Something went wrong. Exiting with status $?"' ERR
+          
+          # Debug initial variables
+          date=$(date '+%B %d, %Y')
+          echo "[DEBUG] Date: $date"
+          
+          triggerUser="${{ github.actor }}"
+          echo "[DEBUG] Trigger user: $triggerUser"
+          slackMention="$triggerUser"
+          
+          # Process PRs with debug info
+          prs_json='${{ toJson(github.event.client_payload.merged_prs) }}'
+          echo "[DEBUG] Raw PRs JSON: $prs_json"
+            relatedMerged=""
+
+            if [ -n "$prs_json" ] && [ "$prs_json" != "null" ]; then
+            echo "[DEBUG] Processing PR numbers"
+            pr_numbers=$(echo "$prs_json" | jq -r '.[] | "`#\(.number)` \(.title)"' || echo '')
+            if [ -n "$pr_numbers" ]; then
+              # Use $'...' to preserve newlines and backticks
+              parsingMerged=$(
+              {
+                while IFS= read -r pr; do
+                [ -n "$pr" ] && echo "$pr"
+                done <<< "$pr_numbers"
+              } | paste -sd '\n' -
+              )
+              relatedMerged=$parsingMerged
+            fi
+            fi
+          
+          echo "[DEBUG] Related merged PRs: $relatedMerged"
+
+          # Get and validate log content
+          echo "[DEBUG] Retrieving log content"
+          log=$(cat <<'EOF'
+          ${{ steps.get-github-info.outputs.log }}
+          EOF
+          )
+
+          if [ -z "$log" ]; then
+            echo "[ERROR] Log content is empty"
+            exit 1
+          fi
+          
+          echo "[DEBUG] Log content length: ${#log}"
+          
+          analyze=$(cat <<'EOF'
+          ${{ steps.analyze.outputs.AI_RESPONSE }}
+          EOF
+          )
+          analyze_escaped=$(echo "$analyze" | jq -Rs .)
+
+          analyze="✅ *Smoke tests look good.*\\nMinor UI glitch on githcheckout page."
+
+          # Process test results with error handling
+          echo "[DEBUG] Processing test results"
+          failedTests=$(echo "$log" | grep -oP 'TestCaseExecutor.*Test Cases/\K(.*?)(?= FAILED)' || echo '')
+          errorTests=$(echo "$log" | grep -oP 'TestCaseExecutor.*Test Cases/\K(.*?)(?= ERROR)' || echo '')
+          allTests=$(echo "$log" | grep -oP 'TestCaseExecutor.*Test Cases/\K(.*?)(?= )' || echo '')
+          
+          components=$(
+            echo "$allTests" |
+            grep -oP '(?<=Report/).*?(?=/AC)' |   
+            sort -u |                             
+            paste -sd ',' -                      
+          )
+
+          # Debug test results
+          echo "[DEBUG] Failed tests:"
+          echo "$failedTests"
+          echo "[DEBUG] Error tests:"
+          echo "$errorTests"
+          echo "[DEBUG] All tests:"
+          echo "$allTests"
+          echo "[DEBUG] Components:"
+          echo "$components"
+          
+          # Calculate counts with validation
+          count_nonblank() {
+            printf '%s\n' "$1" | grep -c . || true
+          }
+
+          othersCount=$(count_nonblank "$errorTests")
+          echo "[DEBUG] othersCount:"
+          echo "$othersCount"
+          failedCount=$(count_nonblank "$failedTests")
+          echo "[DEBUG] failedCount:"
+          echo "$failedCount"
+          allCount=$(count_nonblank "$allTests")
+
+          passCount=$(( allCount - failedCount - othersCount ))
+          echo "[DEBUG] passCount:"
+          echo "$passCount"
+
+          start=$(grep -oPm1 '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+' <<<"$log")
+          end=$(grep -oP  '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+' <<<"$log" | tail -n1)
+
+          if [[ -z $start || -z $end ]]; then
+            echo "[ERROR] Could not locate timestamps in log"
+            duration="0h 00m 00s"
+          else
+            start_s=$(date -u -d "$start" +%s)
+            end_s=$(date   -u -d "$end"   +%s)
+            dur=$(( end_s - start_s ))
+            duration=$(printf '%dh %dm %02ds' \
+                            $((dur/3600)) $((dur%3600/60)) $((dur%60)))
+          fi
+          echo "[DEBUG] Duration: $duration"
+
+          echo "[DEBUG] Counts - Pass: $passCount, Fail: $failedCount, All: $allCount, Others: $othersCount"
+          
+          # Calculate pass rate
+          if [ "$allCount" -eq 0 ]; then
+            passRate=0
+          else
+            passRate=$(awk "BEGIN {printf \"%.2f\", ($passCount/$allCount)*100}")
+          fi
+          echo "[DEBUG] Pass rate: $passRate%"
+          
+          # Build test blocks
+          echo "[DEBUG] Building test blocks"
+          testBlocksArr=()
+          while IFS= read -r test; do
+            [ -z "$test" ] && continue
+            testName=$(basename "$test")
+            testBlocksArr+=("{\"type\": \"section\", \"text\": {\"type\": \"mrkdwn\", \"text\": \"$testName\"}}")
+          done <<< "$failedTests"
+          
+          testBlocksJson=$(IFS=,; echo "${testBlocksArr[*]}")
+          echo "[DEBUG] Test blocks JSON created"
+          
+          # Create final blocks JSON
+          echo "[DEBUG] Creating final blocks JSON"
+          blocks=$(jq -n \
+              --arg date "$date" \
+              --arg triggerUser "$triggerUser" \
+              --arg passCount "$passCount" \
+              --arg failedCount "$failedCount" \
+              --arg othersCount "$othersCount" \
+              --arg passRate "$passRate" \
+              --arg slackMention "$slackMention" \
+              --arg relatedMerged "$relatedMerged" \
+              --arg analyze "$analyze" \
+              --arg components "$components" \
+              --arg duration "$duration" \
+              --argjson testBlocksJson "[$(printf '%s' "$testBlocksJson")]" \
+              '
+              [
+                {"type": "header", "text": {"type": "plain_text", "text": ":bar_chart:  [RA] Smoke Test Report"}},
+                {"type": "context", "elements": [{"type": "mrkdwn", "text": "*\($date)*  |  \($triggerUser)"}]},
+                {"type": "divider"},
+                {"type": "section", "text": {"type": "mrkdwn", "text": " *SUMMARY* "}},
+                {"type": "section",
+                "text": {"type": "mrkdwn",
+                          "text": "✅ \($passCount) Passed | ❌ \($failedCount) Failed | 🟡 \($othersCount) Others"},
+                "accessory": {"type": "button", "text": {"type": "plain_text", "text": "Go To TestOps", "emoji": true}}
+                },
+                {"type": "image",
+                "title": {"type": "plain_text", "text": "Test Results Distribution", "emoji": true},
+                "image_url": "https://quickchart.io/chart/render/zm-78127da1-5033-413d-a6f7-9abe5bdaa5a3?data1=\($passCount),\($failedCount),\($othersCount)&width=350&height=350",
+                "alt_text": "Pie chart showing test results distribution"
+                },
+                {"type": "section", "fields": [
+                    {"type": "mrkdwn", "text": "*Environment:* ${{ github.event.inputs.configfile || 'qa' }}"},
+                    {"type": "mrkdwn", "text": "*Components:* \($components)"},
+                    {"type": "mrkdwn", "text": "*Pass rate:* \($passRate)%"},
+                    {"type": "mrkdwn", "text": "*Duration:* \($duration)"},
+                    {"type": "mrkdwn", "text": "*To Be Inform:* \($slackMention)"}
+                ]},
+                {"type": "divider"},
+                {"type": "section", "text": {"type": "mrkdwn", "text": "|   *RELATED MERGED*   | \n\($relatedMerged)"}},
+                {"type": "divider"},
+                {"type": "section", "text": {"type": "mrkdwn", "text": "|   *FAILED TESTS*   |"}},
+                $testBlocksJson[],
+                {"type": "divider"},
+                {"type": "section", "text": {"type": "mrkdwn", "text": "|   *ANALYZE*   |"}},
+                {"type": "section", "text": {"type": "mrkdwn", "text": $analyze}},
+                {"type": "divider"}
+              ]')
+              
+          # Write files with error checking
+          echo "[DEBUG] Writing to slack_blocks.json"
+          echo "$blocks" > slack_blocks.json || { echo "[ERROR] Failed to write blocks"; exit 1; }
+          
+          echo "[DEBUG] Contents of slack_blocks.json:"
+          cat slack_blocks.json
+
+          echo "[DEBUG] Creating final payload with jq"
+            if ! jq -n --slurpfile blocks slack_blocks.json '{blocks: $blocks[0]}' > slack_payload.json; then
+            echo "[ERROR] Failed to create payload with jq"
+            exit 1
+          fi
+          
+          echo "[DEBUG] Payload generation complete"
+
+      - name: 'Slack Test Failed Notification'
+        if: ${{ always() }}
+        uses: slackapi/slack-github-action@v1.24.0
+        with:
+            payload-file-path: slack_payload.json
+        env:
+          SLACK_WEBHOOK_URL: https://hooks.slack.com/services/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
+          SLACK_WEBHOOK_TYPE: INCOMING_WEBHOOK

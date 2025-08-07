@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA057552 POST_Schedule and Run now - Desktop Browser</name>
+   <tag>fast-test,api,p1,executions</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>56a78b63-69ec-4142-8ae3-0b77f3d5d010</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>202ff624-1b85-421d-9705-308d46a7fb06</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>aa71b01b-0239-4abd-8744-918256b79dc1</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'healthcare-tests - TS_RegressionTest'</defaultValue>
+      <description></description>
+      <id>202ff624-1b85-421d-9705-308d46a7fb06</id>
+      <masked>false</masked>
+      <name>testSuiteName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Web UI Tests Project (Healthcare)'</defaultValue>
+      <description></description>
+      <id>aa71b01b-0239-4abd-8744-918256b79dc1</id>
+      <masked>false</masked>
+      <name>testProjectName</name>
+   </variable>
+</TestCaseEntity>

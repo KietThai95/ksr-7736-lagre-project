@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013483 Verify accessibility of Project Integration</name>
+   <tag>fast-test,ui,p1,admin-accessibility</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8865377c-fd5f-491a-bf36-8703b17b02b6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1fb50c2a-8210-4965-bdfc-ac8da65ba096</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>46443892-05ed-4731-b118-de9f7b8c94e3</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://dev.azure.com/Katalon'</defaultValue>
+      <description></description>
+      <id>1fb50c2a-8210-4965-bdfc-ac8da65ba096</id>
+      <masked>false</masked>
+      <name>integrationUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'TO_Gen3_QA'</defaultValue>
+      <description></description>
+      <id>46443892-05ed-4731-b118-de9f7b8c94e3</id>
+      <masked>false</masked>
+      <name>projectName</name>
+   </variable>
+</TestCaseEntity>

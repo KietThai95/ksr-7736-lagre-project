@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-ST06107 Verify live test with desktop browser</name>
+   <tag>story-test,p1,ui,live-test</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f5f65258-5eda-4fb4-a701-403011ac8322</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0909bb0e-e6b5-41f6-8a07-7c198209941b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Prj Quality Engineering - Native app'</defaultValue>
+      <description></description>
+      <id>0909bb0e-e6b5-41f6-8a07-7c198209941b</id>
+      <masked>false</masked>
+      <name>project</name>
+   </variable>
+</TestCaseEntity>

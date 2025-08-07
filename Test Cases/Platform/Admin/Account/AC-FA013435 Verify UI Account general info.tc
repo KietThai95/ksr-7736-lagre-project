@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC-FA013435 Verify UI Account general info</name>
+   <tag>fast-test,ui,p1,account</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a292a8bf-0c7e-4bcd-91d2-ead8d0f4f07c</testCaseGuid>
+</TestCaseEntity>
